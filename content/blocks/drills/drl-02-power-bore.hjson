@@ -2,7 +2,7 @@ type: BeamDrill
 name: "Power Bore"
 description: "Drills resources from walls using Plasma, Requires power."
 
-health: 480
+health: 400
 size: 2
 hasLiquids: true
 itemCapacity: 20
@@ -16,7 +16,8 @@ consumes: {
 }
     }
 
-drillTime: 240
+drillTime: 120
+optionalBoostIntensity: 2.5
 range: 5
 tier: 3
 rotate: true
@@ -25,11 +26,11 @@ ambientSound: loopDrill
 ambientSoundVolume: 0.1
 
 category: production
-requirements: [ cmtc-itm-01-quartz/30, cmtc-itm-02-ruined-tin/15 ]
+requirements: [ cmtc-itm-01-quartz/15, cmtc-itm-02-ruined-tin/10 ]
 buildTime: 30
 
 research: {
-    parent: cmtc-asp-core-circuit
+    parent: cmtc-drl-01-scraper-drill
     planet: dkv-candemor
 }
 researchCostMultiplier: 0.1

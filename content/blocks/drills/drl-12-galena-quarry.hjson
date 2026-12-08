@@ -1,0 +1,59 @@
+type: AttributeCrafter
+name: "Galena Quarry"
+description: "Drills and extracts galena from the floor, Must be full space, requires power and lignite."
+hasPower: true
+health: 620
+size: 3
+liquidCapacity: 0
+itemCapacity: 40
+attribute: galenic
+squareSprite: false
+category: production
+requirements: [
+  cmtc-itm-01-quartz/200
+  cmtc-itm-04-iron-ingot/50
+  cmtc-itm-07-refined-tin/50
+  cmtc-itm-09-obsidian/80
+  cmtc-itm-14-violium-gem/40
+]
+buildTime: 150
+
+consumes: {
+    power: 2.5
+    items: [ cmtc-itm-18-lignite/2 ]
+}
+
+craftTime: 90
+baseEfficiency: 0
+minEfficiency: 1
+boostScale: 0.1111111111111
+displayEfficiency: false
+displayScaledOutput: false
+
+outputItem: cmtc-itm-20-galena-stone/1
+
+research: {
+    parent: cmtc-drl-09-maplastone-excavator
+    planet: dkv-candemor
+}
+researchCostMultiplier: 1
+
+drawer: {
+    type: DrawMulti
+
+drawers: [
+{
+    type: DrawDefault
+}
+{
+    type: DrawRegion
+    suffix: "-spinner"
+    spinSprite: true
+    rotateSpeed: 8
+}
+{
+    type: DrawRegion
+    suffix: "-top"
+}
+]
+}

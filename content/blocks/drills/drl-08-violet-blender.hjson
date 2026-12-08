@@ -73,7 +73,7 @@ drawers: [
 }
 
 research: {
-    parent: cmtc-cft-18-titanium-furnace
+    parent: cmtc-drl-07-cluster-kiln
     planet: dkv-candemor
     objectives: [ itm-23-darkite-cluster ]
 }

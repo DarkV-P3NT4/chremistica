@@ -8,7 +8,7 @@ hasLiquids: true
 itemCapacity: 30
 liquidCapacity: 24
 consumes: {
-    power: 0.8
+    power: 0.3
     liquids: [ cmtc-gas-02-sulfur-gas/0.1 ]
     liquids: {
     liquids: [ water/0.1 ]
@@ -18,6 +18,7 @@ consumes: {
     }
 
 drillTime: 90
+optionalBoostIntensity: 3
 range: 5
 tier: 5
 rotate: true
@@ -30,11 +31,17 @@ ambientSound: loopDrill
 ambientSoundVolume: 0.1
 
 category: production
-requirements: [ silicon/100, cmtc-itm-01-quartz/30, cmtc-itm-07-refined-tin/40, cmtc-itm-09-obsidian/30, titanium/25 ]
+requirements: [
+  titanium/20
+  silicon/30
+  cmtc-itm-01-quartz/80
+  cmtc-itm-02-ruined-tin/40
+]
 buildTime: 120
 
 research: {
     parent: cmtc-drl-02-power-bore
     planet: dkv-candemor
+    objectives: [ COMING-SOON ]
 }
 researchCostMultiplier: 0.5

@@ -9,7 +9,7 @@ hasItems: true
 itemCapacity: 30
 
 category: production
-requirements: [ cmtc-itm-01-quartz/80, titanium/20, graphite/50, cmtc-itm-09-obsidian/20 ]
+requirements: [ titanium/20, graphite/50, cmtc-itm-01-quartz/80, cmtc-itm-09-obsidian/20 ]
 buildTime: 60
 
 craftTime: 60

@@ -31,7 +31,7 @@ displayScaledOutput: false
 outputLiquid: cmtc-lqd-06-bromine/1
 
 research: {
-    parent: cmtc-drl-05-moisture-condenser
+    parent: bsm-core-nest
     planet: dkv-candemor
     objectives: [ lqd-06-bromine ]
 }
