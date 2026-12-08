@@ -1,0 +1,18 @@
+type: CanvasBlock
+name: Automation Artblock
+description: This is a canvas block, Draw on it!"
+details: "What do you expect it to do? Automatically make art for you like how AI does? Screw you and your 'title' you AI Noobs"
+hideDetails: false
+category: logic
+research: cmtc-lgc-03-automation-elementary-register
+requirements: [
+  silicon/15
+  cmtc-itm-01-quartz/20
+  cmtc-itm-06-aluminum/5
+]
+padding: 3.5
+canvasSize: 24
+size: 3
+health: 400
+solid: false
+researchCostMultiplier: 0.1

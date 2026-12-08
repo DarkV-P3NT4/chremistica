@@ -4,8 +4,11 @@ description: Runs logic command inputted in.
 category: logic
 research: cmtc-asp-core-circuit
 requirements: [
-  cmtc-itm-01-quartz/80
+  silicon/40
+  cmtc-itm-01-quartz/30
+  cmtc-itm-04-iron-ingot/20
 ]
 instructionsPerTick: 2
 size: 1
-researchCostMultiplier: 0.5
+health: 520
+researchCostMultiplier: 0.1

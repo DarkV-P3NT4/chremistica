@@ -1,12 +1,13 @@
 type: MemoryBlock
 name: "Automation Archive"
-description: Stores logic instructions and values. 
+description: Stores registry instructions and values. 
 memoryCapacity: 64
 category: logic
 research: cmtc-lgc-03-automation-elementary-register
 requirements: [
+  silicon/5
   cmtc-itm-01-quartz/15
 ]
-squareSprite: false
+health: 400
 size: 1
-researchCostMultiplier: 0.5
+researchCostMultiplier: 0.1

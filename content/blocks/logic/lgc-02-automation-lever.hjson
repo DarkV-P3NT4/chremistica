@@ -1,10 +1,12 @@
 type: SwitchBlock
 name: "Automation Lever"
-description: Enables or disables logic processors.
+description: Enables or disables automation registers.
 size: 1
 category: logic
 research: cmtc-lgc-03-automation-elementary-register
+health: 250
 requirements: [
-  cmtc-itm-01-quartz/10
+  silicon/10
+  cmtc-itm-01-quartz/15
 ]
-researchCostMultiplier: 0.5
+researchCostMultiplier: 0.1
