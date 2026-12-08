@@ -1,7 +1,7 @@
 type: HeatProducer
 
 name: "Iron Furnace"
-description: "Smelts raw iron into a processed Iron Ingot, Requires Sulfur as fuel."
+description: "Smelts raw iron into a processed Iron Ingot, Requires sulfur as fuel."
 
 health: 450
 size: 2
@@ -56,6 +56,6 @@ drawers: [
 research: {
     parent: cmtc-asp-core-circuit
     planet: dkv-candemor
-    objectives: [ cmtc-itm-03-raw-iron ]
+    objectives: [ cmtc-itm-05-sulfur ]
 }
 researchCostMultiplier: 0.1

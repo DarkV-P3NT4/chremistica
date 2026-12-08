@@ -1,7 +1,7 @@
 type: GenericCrafter
 
 name: "Bromine Molder"
-description: "Press and Molds Bromine into solid Bromium Alloy."
+description: "Press and molds Bromine into solid Bromium Alloy using Iron."
 
 health: 700
 size: 3
@@ -11,7 +11,7 @@ itemCapacity: 30
 squareSprite: false
 
 category: crafting
-requirements: [ cmtc-itm-04-iron-ingot/45, cmtc-itm-07-refined-tin/80, silicon/40, graphite/100, cmtc-itm-09-obsidian/40 ]
+requirements: [ graphite/100, silicon/40, cmtc-itm-04-iron-ingot/45, cmtc-itm-07-refined-tin/80, cmtc-itm-09-obsidian/40 ]
 buildTime: 80
 
 craftTime: 90
@@ -62,7 +62,7 @@ drawers: [
 }
 
 research: {
-    parent: cmtc-cft-06-tin-refiner
+    parent: drl-10-halogenic-accumulator
     planet: dkv-candemor
     objectives: [ cmtc-lqd-06-bromine ]
 }

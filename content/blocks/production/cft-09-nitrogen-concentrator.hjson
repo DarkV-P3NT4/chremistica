@@ -1,7 +1,7 @@
 type: HeatCrafter
 
 name: "Nitrogen Concentrator"
-description: "Concentrates liquid nitrogen from water and power. Requires heat."
+description: "Concentrates Liquid Nitrogen from Water and Power. Requires Heat."
 
 health: 750
 size: 3
@@ -13,7 +13,7 @@ maxEfficiency: 1.5
 squareSprite: false
 
 category: crafting
-requirements: [ silicon/150, cmtc-itm-07-refined-tin/110, cmtc-itm-01-quartz/120, titanium/90, cmtc-itm-10-darkite/30 ]
+requirements: [ titanium/90, silicon/150, cmtc-itm-01-quartz/120, cmtc-itm-07-refined-tin/110, cmtc-itm-10-darkite/30 ]
 buildTime: 220
 
 craftTime: 60

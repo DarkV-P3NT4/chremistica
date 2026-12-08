@@ -1,7 +1,7 @@
 type: GenericCrafter
 
 name: "Titanium Furnace"
-description: "Smelts raw titanium into a Refined Titanium, Requires Sulfur as fuel. Produces waste fragments."
+description: "Smelts Raw Titanium into a Refined Titanium, Requires Sulfur as fuel. Produces waste fragments."
 
 health: 600
 size: 2
@@ -39,8 +39,8 @@ craftEffect: {
 }
 
 research: {
-    parent: cft-07-obsidian-cooling-mold
+    parent: cft-01-iron-furnace
     planet: dkv-candemor
-    objectives: [ cmtc-itm-08-raw-titanium ]
+    objectives: [ cmtc-itm-08-raw-titanium, COMING-SOON ]
 }
 researchCostMultiplier: 0.5

@@ -2,7 +2,7 @@ type: Separator
 
 name: "Package Phaser"
 description: "Generates items slowly using power, There was a trademark label inside the interior of the machinery."
-details: "Coming straight from V.Corps"
+details: "Coming straight from [#C24848]V.Corps®[]"
 
 health: 780
 size: 3
@@ -11,13 +11,13 @@ itemCapacity: 20
 squareSprite: false
 
 category: crafting
-requirements: [ cmtc-itm-04-iron-ingot/40, cmtc-itm-10-darkite/30, cmtc-itm-07-refined-tin/60, graphite/50, cmtc-itm-14-violium-gem/80 ]
+requirements: [ graphite/50, cmtc-itm-04-iron-ingot/40, cmtc-itm-07-refined-tin/60, cmtc-itm-10-darkite/30, cmtc-itm-14-violium-gem/80 ]
 buildTime: 240
 
 craftTime: 120
 
 consumes: {
-    power: 1
+    power: 1.5
 }
 
 results: [

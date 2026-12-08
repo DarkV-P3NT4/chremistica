@@ -1,7 +1,7 @@
 type: GenericCrafter
 
 name: "Scrap Crusher"
-description: "Crushes down Scraps into fine sand bundles."
+description: "Crushes down Scraps into fine Sand bundles."
 
 health: 300
 size: 1
@@ -9,7 +9,7 @@ hasItems: true
 itemCapacity: 20
 
 category: crafting
-requirements: [ cmtc-itm-04-iron-ingot/15, cmtc-itm-02-ruined-tin/30, graphite/10 ]
+requirements: [ graphite/10, cmtc-itm-02-ruined-tin/30, cmtc-itm-04-iron-ingot/15 ]
 buildTime: 20
 
 craftTime: 24

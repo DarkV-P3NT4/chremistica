@@ -1,7 +1,7 @@
 type: GenericCrafter
 
 name: "Multi Fusion Chamber"
-description: "Somewhat expensive but produces essence matter from these list of recipes."
+description: "Somewhat expensive but produces Essence Matter from these list of recipes."
 
 health: 1000
 size: 4
@@ -12,7 +12,7 @@ liquidCapacity: 96
 squareSprite: false
 
 category: crafting
-requirements: [ cmtc-itm-04-iron-ingot/100, cmtc-itm-07-refined-tin/80, titanium/50, cmtc-itm-10-darkite/50, silicon/80, graphite/50 ]
+requirements: [ titanium/50, graphite/50, silicon/80, cmtc-itm-04-iron-ingot/100, cmtc-itm-07-refined-tin/80, cmtc-itm-10-darkite/50  ]
 buildTime: 150
 
 craftTime: 180

@@ -1,7 +1,7 @@
 type: AttributeCrafter
 
 name: "Surge Altar"
-description: "The magic from the storm will be lured in the Altar to create surge alloy, Essence matter is required."
+description: "The magic from the storm will be lured in the Altar to create Surge Alloy, Essence Matter is required."
 
 health: 1210
 size: 4

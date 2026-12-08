@@ -1,7 +1,7 @@
 type: GenericCrafter
 
 name: "Obsidian Cooling Mold"
-description: "Cools down slag using water and molded into fine batches of obsidian."
+description: "Cools down Slag using Water and molded into fine batches of Obsidian."
 
 health: 860
 size: 3
@@ -12,7 +12,7 @@ liquidCapacity: 96
 squareSprite: false
 
 category: crafting
-requirements: [ cmtc-itm-01-quartz/90, cmtc-itm-07-refined-tin/80, silicon/80, graphite/50 ]
+requirements: [ graphite/50, silicon/80, cmtc-itm-01-quartz/90, cmtc-itm-07-refined-tin/80 ]
 buildTime: 150
 
 craftTime: 240
@@ -69,5 +69,6 @@ drawer: {
 research: {
     parent: cft-06-tin-refiner
     planet: dkv-candemor
+    objectives: [ COMING-SOON ]
 }
 researchCostMultiplier: 1

@@ -1,0 +1,61 @@
+type: HeatProducer
+
+name: "Silicon Altar"
+description: "Advanced Silicon Molder, Produces more Silicon and Heat faster, Requires water to prevent overheating."
+
+health: 600
+size: 2
+hasItems: true
+hasPower: true
+itemCapacity: 60
+liquidCapacity: 24
+
+category: crafting
+requirements: [
+    silicon/50
+    cmtc-itm-01-quartz/100,
+    cmtc-itm-04-iron-ingot/60,
+    cmtc-itm-09-obsidian/40
+    cmtc-itm-10-darkite/40
+]
+buildTime: 240
+
+craftTime: 300
+
+consumes: {
+    power: 4.5
+    liquids: [ water/0.2 ]
+    items: [ sand/30, cmtc-itm-05-sulfur/15 ]
+}
+
+outputItem: silicon/15
+
+heatOutput: 9
+warmupRate: 0.02
+
+ambientSound: loopSmelter
+ambientSoundVolume: 0.2
+
+updateEffect: none
+
+craftEffect: smeltsmoke
+
+drawer: {
+    type: DrawMulti
+
+drawers: [
+{
+    type: DrawDefault
+    }
+{
+    type: DrawHeatOutput
+}
+    ]
+}
+
+research: {
+    parent: cmtc-cft-04-silicon-molder
+    planet: dkv-candemor
+    objectives: [ COMING-SOON ]
+}
+researchCostMultiplier: 1

@@ -12,13 +12,13 @@ liquidCapacity: 60
 ignoreLiquidFullness: true
 
 category: crafting
-requirements: [ cmtc-itm-04-iron-ingot/20, cmtc-itm-02-ruined-tin/35 ]
+requirements: [ cmtc-itm-02-ruined-tin/35, cmtc-itm-04-iron-ingot/20, cmtc-itm-06-aluminum/10 ]
 buildTime: 120
 
 craftTime: 30
 
 consumes: {
-    items: [ cmtc-itm-01-quartz/1, cmtc-itm-05-sulfur/2 ]
+    items: [ cmtc-itm-01-quartz/1, cmtc-itm-05-sulfur/1 ]
 }
 
 outputItem: graphite/1

@@ -1,7 +1,7 @@
 type: GenericCrafter
 
 name: "Chemical Vacuum"
-description: "Extracts gases from bromium."
+description: "Extracts gases from Bromium."
 
 health: 800
 size: 3
@@ -11,7 +11,7 @@ liquidCapacity: 60
 itemCapacity: 15
 
 category: crafting
-requirements: [ cmtc-itm-09-obsidian/20, cmtc-itm-04-iron-ingot/55, cmtc-itm-07-refined-tin/60, graphite/90, cmtc-itm-12-bromium/80 ]
+requirements: [ graphite/90, cmtc-itm-04-iron-ingot/55, cmtc-itm-07-refined-tin/60, cmtc-itm-09-obsidian/20, cmtc-itm-12-bromium/80 ]
 buildTime: 80
 
 craftTime: 90
@@ -57,7 +57,7 @@ drawer: {
 }
 
 research: {
-    parent: cmtc-cft-13-steam-chamber
+    parent: drl-10-halogenic-accumulator
     planet: dkv-candemor
 }
 researchCostMultiplier: 1

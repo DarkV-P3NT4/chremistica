@@ -12,10 +12,10 @@ maxEfficiency: 1
 squareSprite: false
 
 category: crafting
-requirements: [ graphite/25, cmtc-itm-02-ruined-tin/10, cmtc-itm-01-quartz/20 ]
+requirements: [ graphite/25, cmtc-itm-01-quartz/20, cmtc-itm-02-ruined-tin/10 ]
 buildTime: 20
 
-craftTime: 10
+craftTime: 20
 
 consumes: {
     items: [ cmtc-itm-06-aluminum/1 ]

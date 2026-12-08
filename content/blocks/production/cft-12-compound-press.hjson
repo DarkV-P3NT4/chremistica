@@ -5,6 +5,7 @@ description: "Presses the Sulfur into a bundle of Sulfur Gas, Continues to produ
 
 health: 700
 size: 2
+squareSprite: false
 hasLiquids: true
 hasItems: true
 hasPower: true

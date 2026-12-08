@@ -1,7 +1,7 @@
 type: GenericCrafter
 
 name: "Gunpowder Mixer"
-description: "Mixes both lignite and sulfur into gunpowder, due to impurities of lignite it turned out to be chunks instead of powder."
+description: "Mixes both Lignite and Sulfur into Gunpowder, due to impurities of lignite it turned out to be chunks instead of powder."
 details: "shouldn't it be called a coal chunk?"
 
 health: 450
@@ -11,7 +11,7 @@ hasPower: true
 squareSprite: false
 
 category: crafting
-requirements: [ graphite/40, cmtc-itm-10-darkite/10, cmtc-itm-06-aluminum/20, silicon/40 ]
+requirements: [ graphite/40, silicon/40, cmtc-itm-06-aluminum/20, cmtc-itm-10-darkite/10 ]
 buildTime: 75
 
 craftTime: 120

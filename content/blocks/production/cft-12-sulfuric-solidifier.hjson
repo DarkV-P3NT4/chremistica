@@ -5,6 +5,7 @@ description: "Solidifies Liquid Sulfur into a bundle of Sulfur, Doing so causes 
 
 health: 800
 size: 2
+squareSprite: false
 hasLiquids: true
 hasItems: true
 hasPower: true
@@ -32,5 +33,6 @@ craftEffect: coalSmeltsmoke
 research: {
     parent: cmtc-cft-02-graphic-pressure
     planet: dkv-candemor
+    objectives: [ cmtc-gas-02-sulfur-gas ]
 }
 researchCostMultiplier: 0.25
