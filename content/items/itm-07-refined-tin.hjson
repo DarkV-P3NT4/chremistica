@@ -1,7 +1,7 @@
-color: "B3B3B3"
+color: "F0E2C5"
 name: "Refined Tin"
 description: "Refined into a Stronger, Durable material capable of becoming a wall, Used for advanced structures and ammo."
-research: cmtc-itm-06-aluminum
+research: cmtc-itm-02-ruined-tin
 hardness: 1
 charge: 0.0
 explosiveness: 0.0
