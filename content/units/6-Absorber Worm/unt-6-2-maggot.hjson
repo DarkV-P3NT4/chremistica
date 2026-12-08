@@ -23,7 +23,6 @@ canDrown: false
 floorMultiplier: 0
 faceTarget: true
 targetAir: false
-hovering: true
 alwaysShootWhenMoving: true
 knockbackMultiplier: 0
 softShadowScl: 2.5
@@ -88,7 +87,7 @@ bullet: {
     hittable: false
     hitEffect: [ hitBulletColor, blastExplosion ]
     despawnEffect: none
-    lifesteal: 0.2
+    lifesteal: 1
     shrinkY: 0
     trailLength: 3
     frontColor: F25555FF
