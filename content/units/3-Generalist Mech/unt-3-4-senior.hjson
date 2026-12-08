@@ -71,8 +71,8 @@ effects: [
 activeEffect: {
     sound: aggressionSenior
     type: SoundEffect
-    minVolume: 1
-    maxVolume: 1
+    minVolume: 0.9
+    maxVolume: 0.9
     minPitch: 1
     maxPitch: 1
 effect: {

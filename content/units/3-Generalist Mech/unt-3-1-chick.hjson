@@ -52,7 +52,7 @@ bullet: {
     height: 12
     damage: 25
     splashDamage: 15
-    splashDamageRadius: 10
+    splashDamageRadius: 18
     speed: 4
     lifetime: 35.4
     keepVelocity: false
@@ -69,9 +69,9 @@ bullet: {
 {
     type: WaveEffect
     sizeFrom: 0
-    sizeTo: 12
+    sizeTo: 20
     strokeFrom: 2
-    strokeTo: 0.1
+    strokeTo: 0
     lifetime: 12
     colorFrom: C9A58FFF
     colorTo: C9A58FFF
@@ -79,20 +79,18 @@ bullet: {
 }
 {
     type: ParticleEffect
-    sizeFrom: 3.1
+    sizeFrom: 6
     sizeTo: 0
     lifetime: 22
     colorFrom: C9A58FFF
     colorTo: C9A58FFF
     interp: pow3Out
     sizeInterp: pow3In
-    particles: 10
+    particles: 6
     length: 16
 }
 {
     type: ParticleEffect
-    sizeFrom: 3
-    sizeTo: 3
     strokeFrom: 2.3
     strokeTo: 0
     lenFrom: 6
@@ -102,8 +100,8 @@ bullet: {
     colorTo: C9A58FFF
     interp: pow3Out
     sizeInterp: pow3In
-    particles: 5
-    length: 15
+    particles: 6
+    length: 24
     line: true
 }
     ]

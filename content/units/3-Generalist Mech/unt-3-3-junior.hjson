@@ -16,7 +16,8 @@ outlineColor: 2F2724
 mechLegColor: 2F2724
 itemCapacity: 0
 stepSound: mechStep
-stepSoundVolume: 0.6
+stepSoundVolume: 0.3
+stepSoundPitch: 1.1
 stepShake: 1
 range: 160
 maxRange: 160
@@ -62,8 +63,8 @@ applyEffect: [
 activeEffect: {
     sound: aggressionJunior
     type: SoundEffect
-    minVolume: 0.5
-    maxVolume: 0.5
+    minVolume: 0.4
+    maxVolume: 0.4
     minPitch: 1
     maxPitch: 1
 effect: {
@@ -117,8 +118,8 @@ bullet: {
     damage: 40
     splashDamage: 30
     splashDamageRadius: 20
-    speed: 3.2
-    lifetime: 51.25
+    speed: 4
+    lifetime: 40
     knockback: 0.5
     impact: true
     keepVelocity: false
@@ -143,7 +144,7 @@ bullet: {
     type: ParticleEffect
     sizeFrom: 3.5
     sizeTo: 0
-    lifetime: 26
+    lifetime: 24
     colorFrom: C9A58FFF
     colorTo: C9A58FFF
     interp: pow3Out
@@ -153,25 +154,23 @@ bullet: {
 }
 {
     type: ParticleEffect
-    sizeFrom: 3
-    sizeTo: 2
     strokeFrom: 3.2
     strokeTo: 0
     lenFrom: 5.4
     lenTo: 3.8
-    lifetime: 26
+    lifetime: 32
     colorFrom: C9A58FFF
     colorTo: C9A58FFF
     interp: pow3Out
     sizeInterp: pow3In
     particles: 8
-    length: 29
+    length: 28
     line: true
 }
 ]
     despawnEffect: none
     smokeEffect: shootBigSmoke
-    trailLength: 4
+    trailLength: 6
 }
     }
 {
@@ -235,9 +234,9 @@ bullet: {
 }
 {
     type: ParticleEffect
-    sizeFrom: 5.5
+    sizeFrom: 4.8
     sizeTo: 0
-    lifetime: 26
+    lifetime: 24
     colorFrom: C9A58FFF
     colorTo: C9A58FFF
     interp: pow3Out
@@ -247,8 +246,6 @@ bullet: {
 }
 {
     type: ParticleEffect
-    sizeFrom: 4
-    sizeTo: 3
     strokeFrom: 2.7
     strokeTo: 0
     lenFrom: 5.5
@@ -258,7 +255,7 @@ bullet: {
     colorTo: C9A58FFF
     interp: pow3Out
     sizeInterp: pow3In
-    particles: 21
+    particles: 12
     length: 48
     line: true
 }
@@ -302,6 +299,8 @@ fragBullet: {
     homingPower: 0.1
     homingRange: 160
     homingDelay: 15
+    weaveMag: 2
+    weaveScale: 4
     frontColor: C9A58FFF
     backColor: 8F665BFF
     trailColor: 8F665BFF
@@ -320,9 +319,9 @@ fragBullet: {
 }
 {
     type: ParticleEffect
-    sizeFrom: 5.5
+    sizeFrom: 4.8
     sizeTo: 0
-    lifetime: 26
+    lifetime: 24
     colorFrom: C9A58FFF
     colorTo: C9A58FFF
     interp: pow3Out
@@ -332,8 +331,6 @@ fragBullet: {
 }
 {
     type: ParticleEffect
-    sizeFrom: 4
-    sizeTo: 3
     strokeFrom: 2.7
     strokeTo: 0
     lenFrom: 5.5
@@ -343,7 +340,7 @@ fragBullet: {
     colorTo: C9A58FFF
     interp: pow3Out
     sizeInterp: pow3In
-    particles: 21
+    particles: 12
     length: 48
     line: true
 }

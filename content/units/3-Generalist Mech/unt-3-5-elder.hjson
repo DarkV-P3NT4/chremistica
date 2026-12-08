@@ -16,6 +16,7 @@ mechLegColor: 2F2724
 itemCapacity: 0
 deathSound: deathSenior
 stepSound: mechStepHeavy
+stepSoundPitch: 0.85
 stepShake: 4
 mechFrontSway: 1
 mechSideSway: 1.12
@@ -236,7 +237,7 @@ bullet: {
     shootCone: 5
     mirror: false
     rotate: false
-    inaccuracy: 12
+    inaccuracy: 24
 
 shoot: {
     shots: 3

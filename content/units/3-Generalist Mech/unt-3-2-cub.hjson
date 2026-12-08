@@ -18,7 +18,7 @@ stepSound: mechStepSmall
 range: 149.6
 maxRange: 149.6
 mechFrontSway: 0.8
-mechSideSway: 0
+mechSideSway: 0.8
 
 immunities: [ cmtc-sts-01-empowered-i, cmtc-sts-02-deprived-i, cmtc-sts-02-deprived-ii, cmtc-sts-05-amplified-i, cmtc-sts-04-sluggish-i ]
 
@@ -59,7 +59,7 @@ weapons: [
 {
     name: cub-arm
     x: 7.75
-    y: 0.5
+    y: -0.75
     top: false
     mirror: true
     rotate: false
@@ -109,13 +109,11 @@ bullet: {
 }
 {
     type: ParticleEffect
-    sizeFrom: 3
-    sizeTo: 3
     strokeFrom: 2.3
     strokeTo: 0
     lenFrom: 4
     lenTo: 6
-    lifetime: 20
+    lifetime: 24
     colorFrom: C9A58FFF
     colorTo: C9A58FFF
     interp: pow3Out
@@ -138,13 +136,11 @@ bullet: {
 }
 {
     type: ParticleEffect
-    sizeFrom: 3
-    sizeTo: 3
     strokeFrom: 2.3
     strokeTo: 0
     lenFrom: 4
     lenTo: 6
-    lifetime: 20
+    lifetime: 24
     colorFrom: C9A58FFF
     colorTo: C9A58FFF
     interp: pow3Out
