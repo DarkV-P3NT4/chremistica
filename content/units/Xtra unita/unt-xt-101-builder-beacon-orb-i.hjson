@@ -1,5 +1,5 @@
 type: tether
-name: "Builder Beacon"
+name: "Builder Beacon I"
 description: "A magic orb spawned from the beacon used to grant statuseffects to allies."
 flying: true
 controller: CargoAI
@@ -47,22 +47,10 @@ parts: [
 {
     type: ShapePart
     radius: 15
-    stroke: 1
+    stroke: 2
     circle: true
     color: 7BCD83FF
     layer: 110
     hollow: true
-}
-{
-    type: HaloPart
-    haloRadius: 11
-    radius: 4
-    sides: 4
-    shapes: 4
-    rotateSpeed: -1.5
-    haloRotateSpeed: 1.5
-    color: 7BCD83FF
-    hollow: true
-    layer: 110
 }
 ]
