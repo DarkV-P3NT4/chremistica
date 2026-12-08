@@ -1,0 +1,18 @@
+type: StorageBlock
+name: Violet Storage
+description: Stores a larger amount of items, Can expand core storage."
+health: 1000
+size: 3
+squareSprite: flase
+itemCapacity: 1000
+category: effect
+requirements: [
+  cmtc-itm-01-quartz/800
+  cmtc-itm-07-refined-tin/600
+  cmtc-itm-14-violium-gem/400
+]
+research: {
+  parent: cnt-01-refined-container
+  planet: dkv-candemor
+}
+coreMerge: true

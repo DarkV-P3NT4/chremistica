@@ -11,6 +11,7 @@ squareSprite: true
 alwaysUnlocked: true
 unitType: cmtc-unt-a1-1-core-mayon
 health: 3500
+armor: 6
 itemCapacity: 5000
 unitCapModifier: 12
 category: effect

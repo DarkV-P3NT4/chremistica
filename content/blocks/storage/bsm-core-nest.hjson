@@ -1,0 +1,23 @@
+type: CoreBlock
+name: Core: Nest
+description: Core of the base. Armored and stores a medium amount of items.
+requirements: [
+  cmtc-itm-01-quartz/1200
+  cmtc-itm-02-ruined-tin/800
+]
+isFirstTier: true
+size: 3
+squareSprite: true
+alwaysUnlocked: false
+unitType: cmtc-unt-b1-1-core-passert
+health: 3500
+itemCapacity: 4500
+unitCapModifier: 15
+category: effect
+research: {
+  planet: dkv-candemor
+  root: true
+  name: B-Side Section
+  objectives: [ itm-12-bromium, COMING-SOON ]
+}
+thrusterLength: 7
