@@ -1,7 +1,7 @@
 type: ItemTurret
 
 name: "Barrel"
-description: "Fires bullets at enemy targets in a rapid fire spread. High ammo efficiency but weak to armored."
+description: "Fires bullets at enemy targets in a rapid fire spread. High ammo efficiency and best against Crowds."
 
 health: 800
 size: 2
@@ -9,9 +9,14 @@ maxAmmo: 30
 ammoPerShot: 1
 reload: 12
 squareSprite: false
+rotateSpeed: 2.75
 
 buildTime: 180
-requirements: [ cmtc-itm-01-quartz/25, cmtc-itm-02-ruined-tin/10, cmtc-itm-06-aluminum/30 ]
+requirements: [
+    cmtc-itm-01-quartz/25
+    cmtc-itm-02-ruined-tin/20
+    cmtc-itm-06-aluminum/30
+]
 category: turret
 outlineColor: 1E0D0D
 
@@ -23,7 +28,7 @@ range: 180
 trackingRange: 240
 shootEffect: shootBigColor
 smokeEffect: shootBigSmoke
-inaccuracy: 14
+inaccuracy: 6
 targetGround: true
 targetAir: false
 velocityRnd: 0.22
@@ -52,37 +57,44 @@ itm-02-ruined-tin: {
     type: BasicBulletType
     collidesAir: false
     width: 10
-    height: 10
-    damage: 12
+    height: 12
+    damage: 15
     lifetime: 44
     speed: 4
-    ammoMultiplier: 3
+    ammoMultiplier: 4
     buildingDamageMultiplier: 0.3
-    armorMultiplier: 1.5
+    armorMultiplier: 1.3
+    pierce: true
+    pierceCap: 2
     frontColor: DCC18FFF
     backColor: 837356FF
     trailColor: 837356FF
     hitColor: DCC18FFF
     hitEffect: hitBulletColor
     despawnEffect: hitBulletColor
-    trailLength: 4
+    trailLength: 6
     fragBullets: 3
+    delayFrags: true
+    fragRandomSpread: 105
 
 fragBullet: {
     type: BasicBulletType
     collidesAir: false
     width: 5
-    height: 5
-    damage: 4
+    height: 7
+    shrinkY: 1
+    damage: 5
     lifetime: 22
     speed: 3
     buildingDamageMultiplier: 0.3
-    frontColor: F4F4F4FF
-    backColor: B3B3B3FF
-    trailColor: B3B3B3FF
-    hitColor: F4F4F4FF
+    pierce: true
+    pierceCap: 3
+    frontColor: DCC18FFF
+    backColor: 837356FF
+    trailColor: 837356FF
+    hitColor: DCC18FFF
     hitEffect: hitBulletColor
-    despawnEffect: hitBulletColor
+    despawnEffect: none
     }
 }
 
@@ -90,57 +102,66 @@ itm-06-aluminum: {
     type: BasicBulletType
     collidesAir: false
     width: 10
-    height: 10
-    damage: 26
+    height: 12
+    damage: 30
     lifetime: 44
     speed: 4
     ammoMultiplier: 6
     buildingDamageMultiplier: 0.3
-    armorMultiplier: 1.3
+    armorMultiplier: 1.25
+    pierce: true
+    pierceCap: 5
     frontColor: F4F4F4FF
     backColor: B3B3B3FF
     trailColor: B3B3B3FF
     hitColor: F4F4F4FF
     hitEffect: hitBulletColor
     despawnEffect: hitBulletColor
-    trailLength: 4
+    trailLength: 6
 }
 
 itm-07-refined-tin: {
     type: BasicBulletType
     collidesAir: false
     width: 10
-    height: 10
-    damage: 21
+    height: 12
+    damage: 17.5
     lifetime: 44
     speed: 4
     ammoMultiplier: 4
     buildingDamageMultiplier: 0.3
-    armorMultiplier: 1.5
-    frontColor: F4F4F4FF
-    backColor: B3B3B3FF
-    trailColor: B3B3B3FF
-    hitColor: F4F4F4FF
+    armorMultiplier: 1.3
+    pierce: true
+    pierceCap: 2
+    frontColor: F0E2C5FF
+    backColor: 8F8572FF
+    trailColor: 8F8572FF
+    hitColor: F0E2C5FF
     hitEffect: hitBulletColor
     despawnEffect: hitBulletColor
-    trailLength: 4
-    fragBullets: 6
+    trailLength: 6
+    fragBullets: 4
+    delayFrags: true
+    fragRandomSpread: 105
 
 fragBullet: {
     type: BasicBulletType
     collidesAir: false
     width: 5
-    height: 5
-    damage: 7
+    height: 7
+    shrinkY: 1
+    damage: 10
     lifetime: 22
     speed: 3
     buildingDamageMultiplier: 0.3
-    frontColor: F4F4F4FF
-    backColor: B3B3B3FF
-    trailColor: B3B3B3FF
-    hitColor: F4F4F4FF
+    pierce: true
+    pierceCap: 3
+    frontColor: F0E2C5FF
+    backColor: 8F8572FF
+    trailColor: 8F8572FF
+    hitColor: F0E2C5FF
     hitEffect: hitBulletColor
-    despawnEffect: hitBulletColor
+    despawnEffect: none
     }
 }
     }

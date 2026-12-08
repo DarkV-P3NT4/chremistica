@@ -274,7 +274,7 @@ chargeEffect: {
 }
 
 research: {
-    parent: cmtc-trt-03-joust
+    parent: cmtc-trt-05-shock
     planet: dkv-candemor
 }
 researchCostMultiplier: 1

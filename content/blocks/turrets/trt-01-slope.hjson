@@ -1,7 +1,7 @@
 type: ItemTurret
 
 name: "Slope"
-description: "Fires fragmentation bullets at enemy targets, Great against crowds."
+description: "Fires fragmentation bullets at enemy targets, Basic frag turret."
 
 health: 640
 size: 2
@@ -9,9 +9,14 @@ maxAmmo: 20
 ammoPerShot: 2
 reload: 60
 squareSprite: false
+rotateSpeed: 3
 
 buildTime: 220
-requirements: [ cmtc-itm-01-quartz/40, cmtc-itm-02-ruined-tin/35, cmtc-itm-04-iron-ingot/20 ]
+requirements: [
+    cmtc-itm-01-quartz/40
+    cmtc-itm-02-ruined-tin/35
+    cmtc-itm-04-iron-ingot/20
+]
 category: turret
 outlineColor: 1E0D0D
 
@@ -48,25 +53,26 @@ itm-01-quartz: {
     type: BasicBulletType
     width: 8
     height: 10
-    damage: 25
+    damage: 22.5
     lifetime: 50
     speed: 3.2
+    ammoMultiplier: 1
     buildingDamageMultiplier: 0.3
     frontColor: C4C3BBFF
     backColor: 706F67FF
     trailColor: 706F67FF
     hitColor: C4C3BBFF
-    hitEffect: [ hitBulletBig, hitBulletColor ]
+    hitEffect: hitBulletColor
     despawnEffect: hitBulletColor
     fragBullets: 3
-    trailLength: 4
+    trailLength: 6
 
 fragBullet: {
     type: BasicBulletType
     width: 4
     height: 5
     shrinkY: 0
-    damage: 8
+    damage: 5
     lifetime: 20
     speed: 3.2
     buildingDamageMultiplier: 0.3
@@ -78,7 +84,6 @@ fragBullet: {
     hitColor: C4C3BBFF
     hitEffect: hitBulletColor
     despawnEffect: none
-    trailLength: 2
     }
 }
 
@@ -89,6 +94,7 @@ itm-02-ruined-tin: {
     damage: 18
     lifetime: 50
     speed: 3.2
+    ammoMultiplier: 2
     buildingDamageMultiplier: 0.3
     frontColor: DCC18FFF
     backColor: 837356FF
@@ -97,14 +103,14 @@ itm-02-ruined-tin: {
     hitEffect: hitBulletColor
     despawnEffect: hitBulletColor
     fragBullets: 5
-    trailLength: 4
+    trailLength: 6
 
 fragBullet: {
     type: BasicBulletType
     width: 4
     height: 5
     shrinkY: 0
-    damage: 10
+    damage: 6
     lifetime: 20
     speed: 3.2
     buildingDamageMultiplier: 0.3
@@ -116,7 +122,6 @@ fragBullet: {
     hitColor: DCC18FFF
     hitEffect: hitBulletColor 
     despawnEffect: none
-    trailLength: 2
     }
 }
 
@@ -124,19 +129,58 @@ itm-04-iron-ingot: {
     type: BasicBulletType
     width: 10
     height: 12
-    damage: 31
+    damage: 30
     lifetime: 50
     speed: 3.2
+    ammoMultiplier: 1
     reloadMultiplier: 0.9
     buildingDamageMultiplier: 0.3
     frontColor: A5ADB5FF
     backColor: 7A8087FF
     trailColor: 7A8087FF
     hitColor: A5ADB5FF
-    hitEffect: [ hitBulletBig, hitBulletColor ]
+    hitEffect: hitBulletColor
     despawnEffect: hitBulletColor
     fragBullets: 3
-    trailLength: 4
+    trailLength: 6
+
+fragBullet: {
+    type: BasicBulletType
+    width: 4
+    height: 5
+    shrinkY: 1
+    damage: 12.5
+    lifetime: 20
+    speed: 3.2
+    buildingDamageMultiplier: 0.3
+    pierce: true
+    pierceCap: 3
+    frontColor: A5ADB5FF
+    backColor: 7A8087FF
+    trailColor: 7A8087FF
+    hitColor: A5ADB5FF
+    hitEffect: hitBulletColor
+    despawnEffect: none
+    }
+}
+
+cmtc-itm-06-aluminum: {
+    type: BasicBulletType
+    width: 10
+    height: 12
+    damage: 28.5
+    lifetime: 50
+    speed: 3.2
+    ammoMultiplier: 1
+    buildingDamageMultiplier: 0.3
+    frontColor: F4F4F4FF
+    backColor: B3B3B3FF
+    trailColor: B3B3B3FF
+    hitColor: F4F4F4FF
+    hitEffect: hitBulletColor
+    despawnEffect: hitBulletColor
+    fragBullets: 3
+    trailLength: 6
 
 fragBullet: {
     type: BasicBulletType
@@ -148,98 +192,13 @@ fragBullet: {
     speed: 3.2
     buildingDamageMultiplier: 0.3
     pierce: true
-    pierceCap: 2
-    frontColor: A5ADB5FF
-    backColor: 7A8087FF
-    trailColor: 7A8087FF
-    hitColor: A5ADB5FF
+    pierceCap: 3
+    frontColor: F4F4F4FF
+    backColor: B3B3B3FF
+    trailColor: B3B3B3FF
+    hitColor: F4F4F4FF
     hitEffect: hitBulletColor
     despawnEffect: none
-    trailLength: 2
-    }
-}
-
-graphite: {
-    type: BasicBulletType
-    width: 8
-    height: 10
-    damage: 22
-    lifetime: 50
-    speed: 3.2
-    reloadMultiplier: 1.25
-    buildingDamageMultiplier: 0.3
-    frontColor: 95ABD9FF
-    backColor: 626F9BFF
-    trailColor: 626F9BFF
-    hitColor: 95ABD9FF
-    trailLength: 4
-    hitEffect: [ hitBulletBig, hitBulletColor ]
-    despawnEffect: hitBulletColor
-    fragBullets: 4
-
-fragBullet: {
-    type: BasicBulletType
-    width: 4
-    height: 5
-    shrinkY: 1
-    damage: 10
-    lifetime: 20
-    speed: 3.2
-    buildingDamageMultiplier: 0.3
-    pierce: true
-    pierceCap: 2
-    frontColor: 95ABD9FF
-    backColor: 626F9BFF
-    trailColor: 626F9BFF
-    hitColor: 95ABD9FF
-    hitEffect: hitBulletColor
-    despawnEffect: none
-    trailLength: 2
-    }
-}
-
-silicon: {
-    type: BasicBulletType
-    width: 8
-    height: 10
-    damage: 19
-    lifetime: 50
-    speed: 3.2
-    reloadMultiplier: 1.1
-    buildingDamageMultiplier: 0.3
-    homingPower: 0.05
-    homingRange: 80
-    homingDelay: 5
-    frontColor: 95ABD9FF
-    backColor: 626F9BFF
-    trailColor: 626F9BFF
-    hitColor: 95ABD9FF
-    trailLength: 4
-    hitEffect: [ hitBulletBig, hitBulletColor ]
-    despawnEffect: hitBulletColor
-    fragBullets: 4
-
-fragBullet: {
-    type: BasicBulletType
-    width: 4
-    height: 5
-    shrinkY: 1
-    damage: 9
-    lifetime: 20
-    speed: 3.2
-    buildingDamageMultiplier: 0.3
-    pierce: true
-    pierceCap: 2
-    homingPower: 0.1
-    homingRange: 80
-    homingDelay: 5
-    frontColor: 95ABD9FF
-    backColor: 626F9BFF
-    trailColor: 626F9BFF
-    hitColor: 95ABD9FF
-    hitEffect: hitBulletColor
-    despawnEffect: none
-    trailLength: 2
     }
 }
 
@@ -252,15 +211,15 @@ cmtc-itm-14-violium-gem: {
     splashDamageRadius: 25.2
     lifetime: 50
     speed: 3.2
-    reloadMultiplier: 0.3
     ammoMultiplier: 1
+    reloadMultiplier: 0.3
     buildingDamageMultiplier: 0.3
     frontColor: B170C7FF
     backColor: 7C528AFF
     trailColor: 7C528AFF
     hitColor: B170C7FF
     trailLength: 8
-    hitEffect: [ hitBulletBig,
+    hitEffect: [ hitBulletColor,
 {
     type: WaveEffect
     sizeFrom: 0

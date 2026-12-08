@@ -1,0 +1,92 @@
+type: PowerTurret
+
+name: "Truthful"
+description: "[white]EXPERIMENTAL USE ONLY!!![] Shoots a thin but long ranged laser at enemy targets, 8%HP Damage"
+
+health: 1850
+size: 3
+reload: 180
+reloadWhileCharging: false
+moveWhileCharging: false
+squareSprite: false
+rotateSpeed: 2.5
+
+buildTime: 580
+requirements: [
+    silicon/150,
+    cmtc-itm-01-quartz/100,
+    cmtc-itm-04-iron-ingot/80,
+    cmtc-itm-06-aluminum/100,
+    cmtc-itm-07-refined-tin/90,
+    cmtc-itm-09-obsidian/30
+]
+category: turret
+outlineColor: 1E0D0D
+
+hasPower: true
+
+consumes: {
+    power: 10
+}
+
+shootSound: shootLancer
+chargeSound: chargeLancer
+soundPitchMin: 0.9
+soundPitchMax: 1.1
+recoil: 1.5
+shake: 10
+range: 200
+trackingRange: 280
+shootEffect: shockwave
+smokeEffect: lancerLaserShootSmoke
+inaccuracy: 0
+
+coolant: {
+    type: ConsumeCoolant
+    allowGas: false
+    allowLiquid: true
+    amount: 0.1
+}
+
+shoot: {
+    shots: 2
+    shotDelay: 12
+    firstShotDelay: 40
+}
+
+drawer: {
+    type: DrawTurret
+    basePrefix: "refined-"
+}
+
+shootType: {
+
+    type: LaserBulletType
+    laserEffect: lancerLaserShootSmoke
+    hitEffect: hitLancer
+    length: 200
+    width: 10
+    sideAngle: 30
+    sideWidth: 3.5
+    sideLength: 25
+    damage: 8000
+    maxDamageFraction: 0.08
+    buildingDamageMultiplier: 0.01
+    pierce: true
+    laserAbsorb: true
+    pierceCap: 2
+    chargeEffect: [ lancerLaserCharge, lancerLaserChargeBegin ]
+    buildingDamageMultiplier: 0.01
+    colors: [ BEBEBE, F4F4F4, ffffff ]
+}
+
+research: {
+    parent: cmtc-trt-07-honest
+    planet: dkv-candemor
+    objectives: [ COMING-SOON ]
+}
+researchCostMultiplier: 1
+
+
+
+

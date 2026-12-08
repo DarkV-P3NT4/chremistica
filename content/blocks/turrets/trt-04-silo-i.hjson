@@ -1,18 +1,22 @@
 type: ItemTurret
 
 name: "Silo [T1]"
-description: "Fires missiles at enemy targets in a shooting pattern."
+description: "Fires missiles at enemy targets in a shooting pattern, Has forms of splash samage."
 
 health: 750
 size: 2
 maxAmmo: 20
 ammoPerShot: 2
-reload: 50
+reload: 60
 
 buildTime: 200
-requirements: [ cmtc-itm-01-quartz/15, graphite/30, cmtc-itm-06-aluminum/25 ]
+requirements: [
+    graphite/30
+    cmtc-itm-01-quartz/40
+    cmtc-itm-06-aluminum/25
+]
 category: turret
-outlineColor: 000000
+outlineColor: 00000000
 
 shootSound: shootMissileLong
 soundPitchMin: 0.9
@@ -20,7 +24,7 @@ soundPitchMax: 1
 recoil: 0
 range: 240
 trackingRange: 320
-shootEffect: [ shootBigColor, vaporSmall ]
+shootEffect: [ shootSmallColor, vaporSmall ]
 smokeEffect: shootBigSmoke
 inaccuracy: 0
 rotateSpeed: 0
@@ -32,6 +36,8 @@ minWarmup: 0.9
 shootWarmupSpeed: 0.05
 warmupMaintainTime: 120
 elevation: 0
+heatColor: 9773B3
+cooldownTime: 120
 
 coolant: {
     type: ConsumeCoolant
@@ -48,8 +54,8 @@ drawer: {
         type: RegionPart
         suffix: "-lid"
         progress: warmup
-        moveX: 3.25
-        moveY: 3.25
+        moveX: 4
+        moveY: 4
     }
   ]
 }
@@ -76,22 +82,24 @@ graphite: {
     splashDamage: 17.5
     splashDamageRadius: 24
     lifetime: 80
-    speed: 3.5
+    speed: 4
     drag: -0.003
-    homingPower: 0.12
-    homingRange: 120
+    homingPower: 0.15
+    homingRange: 80
+    weaveScale: 5
+    weaveMag: 4
     frontColor: 95ABD9FF
     backColor: 626F9BFF
     trailColor: 626F9BFF
     hitColor: 95ABD9FF
-    trailLength: 4
+    trailLength: 12
     hitEffect: [
 {
     type: WaveEffect
     sizeFrom: 0
     sizeTo: 24
-    strokeFrom: 2
-    strokeTo: 0.1
+    strokeFrom: 4
+    strokeTo: 0
     lifetime: 12
     colorFrom: 95ABD9FF
     colorTo: 95ABD9FF
@@ -99,25 +107,29 @@ graphite: {
 }
 {
     type: ParticleEffect
-    sizeFrom: 3
-    sizeTo: 1
-    lifetime: 16
+    sizeFrom: 6
+    sizeTo: 0
+    lifetime: 28
     colorFrom: 95ABD9FF
     colorTo: 95ABD9FF
+    sizeInterp: exp5In
     interp: pow3Out
-    particles: 10
-    length: 16
+    particles: 8
+    length: 30
 }
 {
     type: ParticleEffect
-    sizeFrom: 3
-    sizeTo: 0
-    lifetime: 16
+    lenFrom: 4
+    lenTo: 2
+    strokeFrom: 2.5
+    strokeTo: 0
+    lifetime: 40
     colorFrom: 95ABD9FF
     colorTo: 95ABD9FF
     interp: pow3Out
-    particles: 5
-    length: 15
+    sizeInterp: pow3In
+    particles: 6
+    length: 30
     line: true
 }
     ]
@@ -136,21 +148,23 @@ silicon: {
     splashDamage: 17.5
     splashDamageRadius: 24
     lifetime: 80
-    speed: 3.5
+    speed: 4
     drag: -0.003
-    homingPower: 0.2
-    homingRange: 120
+    homingPower: 0.25
+    homingRange: 80
+    weaveScale: 5
+    weaveMag: 4
     frontColor: 8E9097FF
     backColor: 767A84FF
     trailColor: 767A84FF
     hitColor: 8E9097FF
-    trailLength: 6
+    trailLength: 12
     hitEffect: [
 {
     type: WaveEffect
     sizeFrom: 0
     sizeTo: 24
-    strokeFrom: 2
+    strokeFrom: 4
     strokeTo: 0
     lifetime: 12
     colorFrom: 8E9097FF
@@ -159,28 +173,29 @@ silicon: {
 }
 {
     type: ParticleEffect
-    sizeFrom: 3
-    sizeTo: 1
-    lifetime: 16
+    sizeFrom: 6
+    sizeTo: 0
+    lifetime: 28
     colorFrom: 8E9097FF
-    colorTo: 8E909700
-    colorInterp: exp5In
+    colorTo: 8E9097FF
+    sizeInterp: exp5In
     interp: pow3Out
-    particles: 10
-    length: 16
+    particles: 8
+    length: 24
 }
 {
     type: ParticleEffect
-    sizeFrom: 8
-    sizeTo: 3
-    strokeFrom: 6
+    lenFrom: 4
+    lenTo: 2
+    strokeFrom: 2.5
     strokeTo: 0
-    lifetime: 16
+    lifetime: 40
     colorFrom: 8E9097FF
-    colorTo: 8E909700
+    colorTo: 8E9097FF
+    sizeInterp: pow3In
     interp: pow3Out
-    particles: 5
-    length: 15
+    particles: 6
+    length: 30
     line: true
 }
     ]
@@ -199,51 +214,54 @@ cmtc-itm-09-obsidian: {
     splashDamage: 20
     splashDamageRadius: 28
     lifetime: 80
-    speed: 3.5
+    speed: 4
     drag: -0.003
     homingPower: 0.2
-    homingRange: 120
+    homingRange: 80
+    weaveScale: 5
+    weaveMag: 4
     frontColor: 9773B3FF
     backColor: 6B557DFF
     trailColor: 6B557DFF
     hitColor: 9773B3FF
-    trailLength: 6
+    trailLength: 12
     hitEffect: [
 {
     type: WaveEffect
     sizeFrom: 0
     sizeTo: 28
-    strokeFrom: 2
+    strokeFrom: 4
     strokeTo: 0
     lifetime: 12
-    colorFrom: 6B557DFF
-    colorTo: 6B557DFF
+    colorFrom: 9773B3FF
+    colorTo: 9773B3FF
     interp: pow3Out
 }
 {
     type: ParticleEffect
-    sizeFrom: 3
-    sizeTo: 1
-    lifetime: 16
-    colorFrom: 6B557DFF
-    colorTo: 6B557D00
-    colorInterp: exp5In
+    sizeFrom: 6
+    sizeTo: 0
+    lifetime: 28
+    colorFrom: 9773B3FF
+    colorTo: 9773B3FF
+    sizeInterp: exp5In
     interp: pow3Out
-    particles: 10
+    particles: 8
     length: 28
 }
 {
     type: ParticleEffect
-    sizeFrom: 8
-    sizeTo: 3
-    strokeFrom: 6
+    lenFrom: 4
+    lenTo: 2
+    strokeFrom: 2.5
     strokeTo: 0
-    lifetime: 16
-    colorFrom: 6B557DFF
-    colorTo: 6B557D00
+    lifetime: 40
+    colorFrom: 9773B3FF
+    colorTo: 9773B3FF
     interp: pow3Out
-    particles: 5
-    length: 28
+    sizeInterp: pow3In
+    particles: 6
+    length: 30
     line: true
 }
     ]

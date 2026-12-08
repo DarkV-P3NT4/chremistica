@@ -228,3 +228,9 @@ fragBullet: {
 }
 }
 }
+
+research: {
+    parent: cmtc-trt-11-cobble
+    planet: dkv-candemor
+}
+researchCostMultiplier: 1

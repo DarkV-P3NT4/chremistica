@@ -2,7 +2,7 @@ type: PointDefenseTurret
 name: "Vetex"
 description: "Shoots point lasers that targets enemy kinetic projectiles, lasers and missileunits not included."
 
-rotateSpeed: 8
+rotateSpeed: 4.5
 category: turret
 hasPower: true
 size: 2
@@ -18,9 +18,15 @@ consumes: {
     power: 4
 }
 buildTime: 165
-requirements: [ graphite/100, cmtc-itm-09-obsidian/50, titanium/80, silicon/80 ]
+requirements: [
+    titanium/80,
+    graphite/100,
+    silicon/80,
+    cmtc-itm-09-obsidian/50
+]
 
 research: {
     parent: cmtc-trt-05-shock
     planet: dkv-candemor
+    objectives: [ COMING-SOON ]
 }

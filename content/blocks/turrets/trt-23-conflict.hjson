@@ -34,6 +34,7 @@ velocityRnd: 0
 shake: 5
 minWarmup: 0.94
 shootWarmupSpeed: 0.06
+warmupMaintainTime: 30
 shootCone: 1
 
 coolantMultiplier: 2
@@ -60,7 +61,7 @@ drawer: {
     moveY: 10
     progress: warmup
     moves: [
-    { type: PartMove, progress: recoil, y: -8 }
+    { type: PartMove, progress: reload, y: -8 }
 ]
 }
 {
@@ -129,10 +130,10 @@ itm-14-violium-gem: {
     colorTo: 7C528AFF
     sizeFrom: 1
     sizeTo: 24
-    strokeFrom: 3.4
+    strokeFrom: 4
     strokeTo: 0
     interp: pow3Out
-    lifetime: 30
+    lifetime: 12
 }
 {
     type: ParticleEffect
@@ -146,9 +147,9 @@ itm-14-violium-gem: {
     sizeTo: 8
     lenFrom: 16
     lenTo: 8
-    sizeChangeStart: 12
+    sizeInterp: pow3In
     lifetime: 36
-    length: 28
+    length: 32
     interp: pow3Out
 }
 {
@@ -159,11 +160,9 @@ itm-14-violium-gem: {
     line: true
     strokeFrom: 3
     strokeTo: 0
-    sizeFrom: 6
-    sizeTo: 8
     lenFrom: 16
     lenTo: 8
-    sizeChangeStart: 12
+    sizeInterp: pow3In
     lifetime: 40
     cone: 45
     length: 44
@@ -179,7 +178,5 @@ research: {
 }
 
 researchCostMultiplier: 1.5
-
-
 
 

@@ -6,12 +6,17 @@ description: "Fires long ranged piercing bullets at enemy targets, Great for lon
 health: 600
 size: 2
 maxAmmo: 20
-ammoPerShot: 1
+ammoPerShot: 4
 reload: 120
 squareSprite: false
+rotateSpeed: 2.5
 
-buildTime: 240
-requirements: [ cmtc-itm-01-quartz/25, cmtc-itm-02-ruined-tin/25, cmtc-itm-04-iron-ingot/40 ]
+buildTime: 200
+requirements: [
+    cmtc-itm-01-quartz/25
+    cmtc-itm-02-ruined-tin/25
+    cmtc-itm-04-iron-ingot/40
+]
 category: turret
 outlineColor: 1E0D0D
 
@@ -44,9 +49,10 @@ itm-04-iron-ingot: {
     type: BasicBulletType
     width: 12
     height: 14
-    damage: 80
+    damage: 100
     lifetime: 32
     speed: 7.5
+    ammoMultiplier: 1
     buildingDamageMultiplier: 0.3
     pierce: true
     pierceCap: 4
@@ -54,38 +60,19 @@ itm-04-iron-ingot: {
     backColor: 7A8087FF
     trailColor: 7A8087FF
     hitColor: A5ADB5FF
-    hitEffect: [ hitBulletBig, hitBulletColor ]
+    hitEffect: [ hitBulletColor, circleColorSpark ]
     despawnEffect: hitBulletColor
-    trailLength: 3
-}
-
-graphite: {
-    type: BasicBulletType
-    width: 12
-    height: 14
-    damage: 65
-    lifetime: 32
-    speed: 7.5
-    reloadMultiplier: 1.2
-    buildingDamageMultiplier: 0.3
-    pierce: true
-    pierceCap: 3
-    frontColor: 95ABD9FF
-    backColor: 626F9BFF
-    trailColor: 626F9BFF
-    hitColor: 95ABD9FF
-    trailLength: 4
-    hitEffect: [ hitBulletBig, hitBulletColor ]
-    despawnEffect: hitBulletColor
+    trailLength: 12
 }
 
 itm-06-aluminum: {
     type: BasicBulletType
     width: 12
     height: 14
-    damage: 100
+    damage: 130
     lifetime: 32
     speed: 7.5
+    ammoMultiplier: 1
     buildingDamageMultiplier: 0.3
     pierce: true
     pierceCap: 4
@@ -93,16 +80,56 @@ itm-06-aluminum: {
     backColor: B3B3B3FF
     trailColor: B3B3B3FF
     hitColor: F4F4F4FF
-    hitEffect: [ hitBulletBig, hitBulletColor ]
+    hitEffect: [ hitBulletColor, circleColorSpark ]
     despawnEffect: hitBulletColor
-    trailLength: 3
+    trailLength: 12
 }
+
+itm-07-refined-tin: {
+    type: BasicBulletType
+    width: 12
+    height: 14
+    damage: 110
+    lifetime: 32
+    speed: 7.5
+    ammoMultiplier: 2
+    buildingDamageMultiplier: 0.3
+    pierce: true
+    pierceCap: 3
+    frontColor: F0E2C5FF
+    backColor: 8F8572FF
+    trailColor: 8F8572FF
+    hitColor: F0E2C5FF
+    hitEffect: [ hitBulletColor, circleColorSpark ]
+    despawnEffect: hitBulletColor
+    trailLength: 12
+    fragBullets: 4
+    delayFrags: true
+
+fragBullet: {
+    type: BasicBulletType
+    width: 10
+    height: 12
+    shrinkY: 1
+    damage: 15
+    lifetime: 30
+    speed: 4
+    buildingDamageMultiplier: 0.3
+    frontColor: F0E2C5FF
+    backColor: 8F8572FF
+    trailColor: 8F8572FF
+    hitColor: F0E2C5FF
+    hitEffect: hitBulletColor
+    despawnEffect: none
+    }
+}
+    
 
 cmtc-itm-09-obsidian: {
     type: BasicBulletType
     width: 14
     height: 18
-    damage: 135
+    damage: 165
     lifetime: 32
     speed: 7.5
     pierce: true
@@ -114,10 +141,10 @@ cmtc-itm-09-obsidian: {
     backColor: 6B557DFF
     trailColor: 6B557DFF
     hitColor: 9773B3FF
-    trailLength: 3
+    trailLength: 8
     hitEffect: [ hitBulletBig, hitBulletColor ]
     despawnEffect: hitBulletColor
-    fragBullets: 16
+    fragBullets: 12
     delayFrags: true
 
 fragBullet: {
@@ -125,9 +152,9 @@ fragBullet: {
     width: 10
     height: 12
     shrinkY: 1
-    damage: 15
-    lifetime: 8
-    speed: 8
+    damage: 20
+    lifetime: 16
+    speed: 4
     buildingDamageMultiplier: 0.1
     pierce: true
     pierceCap: 3

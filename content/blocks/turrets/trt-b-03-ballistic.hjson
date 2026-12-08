@@ -11,7 +11,7 @@ reload: 600
 liquidCapacity: 150
 
 buildTime: 680
-requirements: [ titanium/80, cmtc-itm-12-bromium/210, silicon/300, cmtc-itm-09-obsidian/500 ]
+requirements: [ titanium/180, cmtc-itm-12-bromium/210, silicon/300, cmtc-itm-09-obsidian/500 ]
 category: turret
 outlineColor: 161C2D
 

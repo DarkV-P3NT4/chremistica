@@ -1,15 +1,20 @@
 type: PowerTurret
 
 name: "Joust"
-description: "Fires quick lasers at enemy targets."
+description: "Fires fast paced lasers at enemy targets, Good for ammo saving but requires power."
 
 health: 800
 size: 2
 reload: 15
 squareSprite: false
+rotateSpeed: 3.25
 
 buildTime: 300
-requirements: [ cmtc-itm-01-quartz/30, cmtc-itm-02-ruined-tin/45, cmtc-itm-04-iron-ingot/20 ]
+requirements: [
+    cmtc-itm-01-quartz/30
+    cmtc-itm-02-ruined-tin/45
+    cmtc-itm-04-iron-ingot/20
+]
 category: turret
 outlineColor: 1E0D0D
 
@@ -25,7 +30,7 @@ soundPitchMax: 1.1
 recoil: 1.5
 range: 148
 trackingRange: 180
-shootEffect: none
+shootEffect: colorSpark
 smokeEffect: lancerLaserShootSmoke
 inaccuracy: 0
 
@@ -51,7 +56,7 @@ shootType: {
     sideAngle: 90
     sideWidth: 1
     sideLength: 20
-    damage: 25
+    damage: 20
     pierce: true
     laserAbsorb: true
     pierceCap: 3

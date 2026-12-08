@@ -1,0 +1,265 @@
+type: ItemTurret
+
+name: "Arbalest"
+description: "What do you mean it is a ballista?!."
+
+health: 3000
+size: 4
+maxAmmo: 50
+ammoPerShot: 5
+reload: 120
+liquidCapacity: 0
+
+buildTime: 300
+requirements: [ titanium/150, cmtc-itm-12-bromium/210, cmtc-itm-10-darkite/150, cmtc-itm-09-obsidian/200, graphite/150 ]
+category: turret
+outlineColor: 161C2D
+
+shootSound: shootArbalest
+recoil: 2
+range: 400
+trackingRange: 480
+shootEffect: none
+smokeEffect: none
+inaccuracy: 0
+shootY: 2
+shootCone: 1.5
+minWarmup: 0.94
+shootWarmupSpeed: 0.04
+shake: 5
+rotateSpeed: 1
+targetUnderBlocks: false
+unitSort: strongest
+
+drawer: {
+    type: DrawTurret
+    basePrefix: "reshined-"
+
+    parts: [
+{
+    type: RegionPart
+    suffix: "-string"
+    mirror: true
+    growY: 1.5
+    moveY: -12
+    growProgress: warmup
+    moves: [
+{
+    type: PartMove
+    gy: -2
+    y: 16
+    growProgress: {
+    type: recoil
+    ops: [
+    { op: curve, interp: pow3In }
+    ]
+    }
+    progress: {
+    type: recoil
+    ops: [
+    { op: curve, interp: pow3In }
+    ]
+    }
+}
+    ]
+}
+{
+    type: RegionPart
+    suffix: "-mid"
+    moveY: -12
+    growY: 0.5
+    mirror: false
+    growProgress: warmup
+    moves: [
+{
+    type: PartMove
+    y: 16
+    gy: -1
+    growProgress: {
+    type: recoil
+    ops: [
+    { op: curve, interp: pow3In }
+    ]
+    }
+    progress: {
+    type: recoil
+    ops: [
+    { op: curve, interp: pow3In }
+    ]
+    }
+}
+    ]
+}
+{
+    type: RegionPart
+    suffix: "-handle"
+    mirror: false
+    moveY: -0.5
+    progress: {
+    type: recoil
+    ops: [
+    { op: curve, interp: pow3In }
+    ]
+    }
+}
+]
+}
+
+
+ammoTypes: {
+
+surge-alloy: {
+    type: BasicBulletType
+    sprite: "cmtc-arrowbolt"
+    width: 21.375
+    height: 25.65
+    shrinkY: 0.25
+    shrinkInterp: pow2In
+    reloadMultiplier: 1
+    ammoMultiplier: 1
+    damage: 560
+    speed: 6.4
+    lifetime: 62.5
+    knockback: 5
+    impact: true
+    pierce: true
+    pierceCap: 6
+    pierceBuilding: true
+    hitSound: hitHookshot
+    hitSoundVolume: 0.5
+    hitShake: 1.5
+    despawnShake: 1
+    lightning: 9
+    lightningDamage: 5
+    lightningLength: 10
+    lightningLengthRand: 8
+    lightningColor: FCF387FF
+    frontColor: FCF387FF
+    backColor: E8D174FF
+    trailColor: E8D174FF
+    hitColor: FCF387FF
+    shootSound: shootArbalestSurge
+    hitEffect: [ squareWaveEffect, hitLancer,
+{
+    type: ParticleEffect
+    particles: 12
+    cone: 30
+    length: 32
+    lifetime: 42
+    colorFrom: FCF387FF
+    colorTo: FCF387FF
+    line: true
+    strokeFrom: 2
+    strokeTo: 0
+    lenFrom: 8
+    lenTo: 7
+    interp: pow3Out
+    sizeInterp: pow2In
+}
+{
+    type: ParticleEffect
+    particles: 8
+    cone: 30
+    length: 39
+    lifetime: 48
+    colorFrom: FCF387FF
+    colorTo: FCF387FF
+    line: true
+    strokeFrom: 2.2
+    strokeTo: 0
+    lenFrom: 9
+    lenTo: 8.5
+    interp: pow3Out
+    sizeInterp: pow2In
+}
+    ]
+    despawnEffect: flakExplosionBig
+    bulletInterval: 2.5
+    intervalBullets: 3
+    despawnSound: explosionArtilleryShock
+
+intervalBullet: {
+    type: LightningBulletType
+    damage: 10
+    lightningLength: 5
+    lightningLengthRand: 4
+    lightningColor: FCF387FF
+    hitEffect: hitLancerLow
+    despawnSound: shockBullet
+    }
+}
+
+itm-09-obsidian: {
+    type: BasicBulletType
+    sprite: "cmtc-arrowbolt"
+    width: 21.375
+    height: 25.65
+    shrinkY: 0.25
+    shrinkInterp: pow2In
+    reloadMultiplier: 0.9
+    ammoMultiplier: 1
+    damage: 600
+    speed: 6.4
+    lifetime: 62.5
+    knockback: 5
+    impact: true
+    pierce: true
+    pierceCap: 10
+    pierceBuilding: true
+    pierceArmor: true
+    hitSound: hitHookshot
+    hitSoundVolume: 0.5
+    hitShake: 1.5
+    despawnShake: 1
+    frontColor: 9773B3FF
+    backColor: 6B557DFF
+    trailColor: 6B557DFF
+    hitColor: 9773B3FF
+    hitEffect: [
+{
+    type: ParticleEffect
+    particles: 12
+    cone: 30
+    length: 32
+    lifetime: 42
+    colorFrom: 9773B3FF
+    colorTo: 9773B3FF
+    line: true
+    strokeFrom: 2
+    strokeTo: 0
+    lenFrom: 8
+    lenTo: 7
+    interp: pow3Out
+    sizeInterp: pow2In
+}
+{
+    type: ParticleEffect
+    particles: 8
+    cone: 30
+    length: 39
+    lifetime: 48
+    colorFrom: 9773B3FF
+    colorTo: 9773B3FF
+    line: true
+    strokeFrom: 2.2
+    strokeTo: 0
+    lenFrom: 9
+    lenTo: 8.5
+    interp: pow3Out
+    sizeInterp: pow2In
+}
+    ]
+    despawnEffect: flakExplosionBig
+}
+}
+
+research: {
+    parent: cmtc-trt-b-01-slime
+    planet: dkv-candemor
+}
+
+researchCostMultiplier: 1
+
+
+
+

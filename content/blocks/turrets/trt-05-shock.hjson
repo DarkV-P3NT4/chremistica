@@ -1,15 +1,21 @@
 type: PowerTurret
 
 name: "Shock"
-description: "Fires a giant shell that conjure an energy field in an area."
+description: "Fires slow moving shells that electrocutes anything in an area, Powerful in a few scenarios."
 
 health: 1000
 size: 3
-reload: 60
+reload: 210
 squareSprite: false
+rotateSpeed: 2.35
 
 buildTime: 300
-requirements: [ graphite/60, cmtc-itm-07-refined-tin/50, cmtc-itm-04-iron-ingot/60, silicon/40 ]
+requirements: [
+    graphite/60
+    silicon/40
+    cmtc-itm-04-iron-ingot/60
+    cmtc-itm-07-refined-tin/50
+]
 category: turret
 outlineColor: 1E0D0D
 
@@ -19,16 +25,28 @@ consumes: {
     power: 3.6
 }
 
-shootSound: shootArc
+shootSound: shootSmite
 soundPitchMin: 0.9
 soundPitchMax: 1.1
 recoil: 1.5
 range: 180
 trackingRange: 240
-shootEffect: sparkShoot
-smokeEffect: none
+targetAir: false
+shootEffect: [ shootTitan, colorSparkBig,
+{
+    type: WaveEffect
+    sizeFrom: 0
+    sizeTo: 16
+    colorFrom: D2BF7E
+    colorTo: D2BF7E
+    strokeFrom: 4.5
+    strokeTo: 0
+    lifetime: 12
+}
+    ]
+smokeEffect: shootSmokeSmite
 inaccuracy: 0
-shootY: 3
+shootY: 3.5
 
 coolant: {
     type: ConsumeCoolant
@@ -43,30 +61,68 @@ drawer: {
 }
 
 shoot: {
-    shots: 20
-    shotDelay: 1
+    shots: 3
+    shotDelay: 20
 }
 
 shootType: {
-    type: LightningBulletType
-    collidesAir: true
-    buildingDamageMultiplier: 0.3
-    ammoMultiplier: 1
-    lightningLength: 30
-    damage: 10
+    type: BasicBulletType
+    sprite: large-orb
+    width: 12
+    height: 12
+    hitSize: 8
+    shrinkY: 0
+    damage: 40
+    splashDamage: 40
+    splashDamageRadius: 24
+    speed: 4
+    lifetime: 100
+    drag: 0.02
+    collidesAir: false
+    reflectable: false
+    frontColor: D2BF7E
+    backColor: A49050
+    trailColor: A49050
+    hitColor: D2BF7E
+    trailLength: 12
+    hitSound: explosionArtilleryShock
+    hitShake: 2
+    lightning: 4
+    lightningLength: 8
+    lightningLengthRand: 5
+    lightningDamage: 15
     lightningColor: D2BF7E
-
-lightningType: {
-    collidesAir: true
-    width: 0
-    hittable: false
-    buildingDamageMultiplier: 0.70
-    statusDuration: 30
-    status: cmtc-sts-06-dilemma-i
-    lifetime: 3
-    hitEffect: hitLancer
-    despawnEffect: none
+    hitEffect: [ hitLancer,
+{
+    type: WaveEffect
+    sizeFrom: 0
+    sizeTo: 26
+    colorFrom: D2BF7E
+    colorTo: D2BF7E
+    strokeFrom: 4.5
+    strokeTo: 0
+    lifetime: 12
 }
+{
+    type: WrapEffect
+    effect: circleColorSpark
+    color: D2BF7E
+    rotation: 24
+}
+    ]
+    despawnEffect: none
+    intervalBullets: 3
+    bulletInterval: 8
+
+intervalBullet: {
+    type: LightningBulletType
+    damage: 10
+    lightningLength: 4
+    lightningLengthRand: 2
+    lightningColor: D2BF7E
+    hitEffect: hitLancerLow
+    despawnSound: shockBullet
+    }
     }
 
 research: {
@@ -74,7 +130,3 @@ research: {
     planet: dkv-candemor
 }
 researchCostMultiplier: 0.25
-
-
-
-

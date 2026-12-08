@@ -9,9 +9,14 @@ maxAmmo: 20
 ammoPerShot: 1
 reload: 60
 squareSprite: false
+rotateSpeed: 2.5
 
 buildTime: 280
-requirements: [ cmtc-itm-01-quartz/80, cmtc-itm-07-refined-tin/50, cmtc-itm-09-obsidian/40 ]
+requirements: [
+    cmtc-itm-01-quartz/80,
+    cmtc-itm-07-refined-tin/50,
+    cmtc-itm-09-obsidian/40
+]
 category: turret
 outlineColor: 1E0D0D
 
@@ -193,6 +198,7 @@ fragBullet: {
 research: {
     parent: cmtc-trt-06-barrel
     planet: dkv-candemor
+    objectives: [ COMING-SOON ]
 }
 
 researchCostMultiplier: 0.5

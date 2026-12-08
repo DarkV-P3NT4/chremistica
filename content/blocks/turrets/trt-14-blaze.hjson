@@ -1,7 +1,7 @@
 type: ItemTurret
 
 name: "Blaze"
-description: "Fires ignited flames to enemy targets rapidly."
+description: "Fires ignited flames at enemy targets rapidly."
 
 health: 1000
 size: 2
@@ -11,7 +11,12 @@ reload: 10
 squareSprite: false
 
 buildTime: 240
-requirements: [ cmtc-itm-01-quartz/60, cmtc-itm-02-ruined-tin/35, cmtc-itm-04-iron-ingot/20, cmtc-itm-09-obsidian/20 ]
+requirements: [
+    cmtc-itm-01-quartz/60,
+    cmtc-itm-02-ruined-tin/35,
+    cmtc-itm-04-iron-ingot/20,
+    cmtc-itm-09-obsidian/20
+]
 category: turret
 outlineColor: 1E0D0D
 
@@ -83,9 +88,9 @@ itm-18-lignite: {
     statusDuration: 240
     status: burning
     pierce: true
-    lifetime: 8
-    speed: 12.5
-    damage: 40
+    lifetime: 25
+    speed: 4
+    damage: 111
     width: 0
     height: 0
     hitEffect: hitFlameSmall
@@ -99,9 +104,9 @@ itm-05-sulfur: {
     statusDuration: 600
     status: burning
     pierce: true
-    lifetime: 8
-    speed: 12.5
-    damage: 25
+    lifetime: 25
+    speed: 4
+    damage: 58
     width: 0
     height: 0
     hitEffect: hitFlameSmall
@@ -112,7 +117,7 @@ itm-05-sulfur: {
 research: {
     parent: cmtc-trt-06-barrel
     planet: dkv-candemor
-    objectives: [ cmtc-itm-18-lignite ]
+    objectives: [ cmtc-itm-18-lignite, COMING-SOON ]
 }
 
 researchCostMultiplier: 1

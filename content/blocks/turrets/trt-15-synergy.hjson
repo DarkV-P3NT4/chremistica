@@ -9,9 +9,15 @@ maxAmmo: 30
 ammoPerShot: 3
 reload: 30
 squareSprite: false
+rotateSpeed: 2.25
 
 buildTime: 120
-requirements: [ silicon/30, cmtc-itm-07-refined-tin/10, cmtc-itm-09-obsidian/30, cmtc-itm-10-darkite/20 ]
+requirements: [
+    silicon/30,
+    cmtc-itm-07-refined-tin/10,
+    cmtc-itm-09-obsidian/30,
+    cmtc-itm-10-darkite/20
+]
 category: turret
 outlineColor: 1E0D0D
 
@@ -26,7 +32,7 @@ trackingRange: 240
 shootEffect: shootBigColor
 smokeEffect: shootBigSmoke
 inaccuracy: 3
-shootY: 6
+shootY: 6.5
 velocityRnd: 0.1
 
 coolant: {
@@ -52,8 +58,9 @@ drawer: {
     suffix: "-gilded"
     under: true
     mirror: true
-    moveY: -1
+    moveY: -0.5
     moveX: 0.25
+    moveRot: -5
     progress: recoil
 }
     ]
@@ -122,7 +129,7 @@ itm-14-violium-gem: {
     }
 
 research: {
-    parent: cmtc-trt-06-barrel
+    parent: cmtc-trt-10-extragon
     planet: dkv-candemor
 }
 

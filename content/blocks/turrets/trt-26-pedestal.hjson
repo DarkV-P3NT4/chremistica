@@ -232,10 +232,9 @@ fragBullet: {
 research: {
     parent: cmtc-trt-04-silo-i
     planet: dkv-candemor
+    objectives: [ COMING-SOON ]
 }
 
 researchCostMultiplier: 0.5
-
-
 
 
