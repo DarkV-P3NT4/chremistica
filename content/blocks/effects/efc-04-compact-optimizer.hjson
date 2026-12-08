@@ -38,5 +38,6 @@ category: effect
 research: {
 parent: cmtc-efc-01-compact-fabricator
 planet: dkv-candemor
+objectives: [ COMING-SOON ]
 }
 researchCostMultiplier: 1

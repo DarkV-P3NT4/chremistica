@@ -1,0 +1,109 @@
+type: ShockMine
+
+name: "Bromine Landmine"
+description: "Made out of Bromium Alloy, Triggers a cloud of bromine to burn enemy targets around the clouds."
+
+health: 100
+hasShadow: false
+size: 1
+damage: 0
+tileDamage: 50
+length: 0
+tendrils: 0
+research: cmtc-trt-b-01-slime
+destroySound: none
+shots: 1
+bullet: {
+    instantDisappear: true
+    splashDamage: 200
+    splashDamageRadius: 24
+    scaledSplashDamage: true
+    status: cmtc-sts-14-bromine-burns
+    statusDuration: 300
+    hitColor: 7A3E19FF
+    hitEffect: {
+    type: WrapEffect
+    rotation: 28
+    effect: circleColorSpark
+    color: 7A3E19FF
+}
+    despawnSound: explosionTrap2
+    despawnEffect: [ vapor, hitSquaresColor,
+{
+    type: WaveEffect
+    colorFrom: 7A3E19FF
+    colorTo: 7A3E19FF
+    sizeFrom: 0
+    sizeTo: 25
+    strokeFrom: 3
+    strokeTo: 0
+    lifetime: 12
+}
+{
+    type: ParticleEffect
+    colorFrom: 7A3E1980
+    colorTo: 7A3E1900
+    sizeFrom: 4
+    sizeTo: 6
+    sizeInterp: pow3Out
+    colorInterp: pow5In
+    length: 24
+    interp: exp5Out
+    particles: 4
+    lifetime: 600
+}
+{
+    type: ParticleEffect
+    colorFrom: 7A3E1966
+    colorTo: 7A3E1900
+    sizeFrom: 5
+    sizeTo: 3.5
+    sizeInterp: pow3Out
+    colorInterp: pow5In
+    length: 24
+    interp: exp5Out
+    particles: 5
+    lifetime: 600
+}
+    ]
+    fragBullets: 1
+
+fragBullet: {
+    width: 0
+    height: 0
+    collides: false
+    hittable: false
+    absorbable: false
+    reflectable: false
+    lifetime: 600
+    speed: 0
+    damage: 0
+    drag: 1
+    intervalBullets: 1
+    bulletInterval: 30
+    despawnEffect: none
+    hitEffect: none
+
+intervalBullet: {
+    instantDisappear: true
+    splashDamage: 45
+    splashDamageRadius: 24
+    scaledSplashDamage: true
+    status: cmtc-sts-14-bromine-burns
+    statusDuration: 300
+    hitColor: 7A3E19FF
+    hitEffect: none
+    despawnEffect: none
+}
+}
+}
+
+teamAlpha: 0.15
+requirements: [
+    silicon/10
+    cmtc-itm-01-quartz/15
+    cmtc-itm-12-bromium/50
+]
+category: effect
+researchCostMultiplier: 0.1
+
