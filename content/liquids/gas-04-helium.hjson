@@ -1,0 +1,16 @@
+name: "Helium"
+description: "A strange noble gas that cannot be incinerated but is used for some unique types of technology."
+heatCapacity: 0.4
+explosiveness: 0.0
+temperature: 0.5
+coolant: false
+gas: true
+color: D9E6FF
+flammability: 0.0
+gasColor: B6BFD6
+barColor: B6BFD6
+incinerable: false
+lightColor: D9E6FF
+research: {
+  parent: cmtc-gas-05-bromine-gas
+}
