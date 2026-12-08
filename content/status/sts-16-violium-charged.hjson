@@ -1,3 +1,10 @@
 name: Violium Charged
 
 affinities: [ wet ]
+
+effect: {
+    type: WrapEffect
+    rotation: 8
+    color: B170C7
+    effect: circleColorSpark
+}

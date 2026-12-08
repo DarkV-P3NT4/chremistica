@@ -1,7 +1,30 @@
 name: Bromine Burns
-speedMultiplier: 0.9
+speedMultiplier: 0.85
 healthMultiplier: 0.95
-damage: 0.25
+damage: 0.5
 color: 7A3E19
 
-effect: pulverize
+affinities: [ burning ]
+
+effect: [
+{
+    type: ParticleEffect
+    sizeFrom: 1.6
+    sizeTo: 1
+    lifetime: 28
+    colorFrom: 7A3E1933
+    colorTo: 7A3E1900
+    particles: 3
+    length: 2
+}
+{
+    type: ParticleEffect
+    sizeFrom: 2.1
+    sizeTo: 1.1
+    lifetime: 42
+    colorFrom: 7A3E1980
+    colorTo: 7A3E1900
+    particles: 2
+    length: 3
+}
+    ]
