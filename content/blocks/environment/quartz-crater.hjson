@@ -1,0 +1,4 @@
+type: Floor
+name: Quartz Crater
+variants: 3
+blendGroup: quartz-floor

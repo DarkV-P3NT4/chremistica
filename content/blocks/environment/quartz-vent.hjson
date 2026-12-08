@@ -3,6 +3,7 @@ type: SteamVent
 blendGroup: quartz-floor
 parent: quartz-floor
 effect: ventSteam
+effectColor: 353532
 variants: 2
 attributes: {
    steam: 1

@@ -3,6 +3,7 @@ type: SteamVent
 blendGroup: ferric-stone
 parent: ferric-stone
 effect: ventSteam
+effectColor: 1E1515FF
 variants: 2
 attributes: {
    steam: 1

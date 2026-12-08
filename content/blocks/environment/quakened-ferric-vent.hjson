@@ -3,7 +3,10 @@ type: SteamVent
 blendGroup: quakened-ferric-floor
 parent: quakened-ferric-floor
 effect: ventSteam
+effectColor: 1E1515FF
 variants: 2
 attributes: {
    steam: 1
 }
+damageTaken: 0.3
+speedMultiplier: 0.5

@@ -4,6 +4,7 @@ blendGroup: sulfur-floor
 parent: sulfur-floor
 effect: ventSteam
 variants: 3
+effectColor: 5D5331
 attributes: {
    steam: 1
 }
