@@ -1,0 +1,13 @@
+captureWave: 20
+planet: dkv-candemor
+sector: 12
+difficulty: 2
+research: {
+  parent: sct-01-x-the-start
+  objectives: [
+{
+    type: SectorComplete
+    preset: sct-01-x-the-start
+}
+    ]
+}
