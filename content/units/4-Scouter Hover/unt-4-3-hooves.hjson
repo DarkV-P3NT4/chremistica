@@ -167,7 +167,7 @@ bullet: {
     statusDuration: 90
     collidesAir: false
     colors: [ 6369AEFF, 96A5F8FF, ffffffff ]
-    shootEffect: [
+    shootEffect: [ colorSpark,
 {
     type: ParticleEffect
     particles: 12
@@ -205,8 +205,6 @@ bullet: {
     type: ParticleEffect
     particles: 8
     line: true
-    sizeFrom: 3.2
-    sizeTo: 2.7
     strokeFrom: 1.2
     strokeTo: 2
     lenFrom: 5
@@ -236,7 +234,7 @@ bullet: {
     sizeTo: 5
     colorFrom: 6369AEFF
     colorTo: 96A5F8FF
-    interp: pow3Out
+    interp: pow2Out
     length: 0
     particles: 1
     lifetime: 46

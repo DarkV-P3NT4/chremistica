@@ -31,6 +31,8 @@ moveSoundVolume: 0.9
 moveSoundPitchMin: 0.5
 moveSoundPitchMax: 1.2
 knockbackMultiplier: 2.15
+engineSize: 2
+engineOffset: 6.6
 
 immunities: [ cmtc-sts-04-sluggish-i ]
 
@@ -74,7 +76,7 @@ weapons: [
     name: paw-gun
     x: 3.75
     y: 0.75
-    layerOffset: -0.0001
+    layerOffset: -0.00001
     mirror: true
     alternate: true
     rotate: false
@@ -106,39 +108,35 @@ bullet: {
     trailLength: 3
     hitEffect: {
     type: ParticleEffect
-    sizeFrom: 4
-    sizeTo: 2
-    strokeFrom: 1.7
-    strokeTo: 0.1
+    lenFrom: 7
+    lenTo: 4
+    strokeFrom: 2
+    strokeTo: 0
     colorFrom: 96A5F8FF
     colorTo: 96A5F8FF
-    particles: 8
-    length: 8
-    cone: 30
-    line: true
-    lifetime: 6
-}
-    despawnEffect: {
-    type: ParticleEffect
-    sizeFrom: 4
-    sizeTo: 2
-    strokeFrom: 1.7
-    strokeTo: 0.1
-    colorFrom: 96A5F8FF
-    colorTo: 96A5F8FF
-    particles: 8
-    length: 8
+    particles: 4
+    length: 12
     cone: 30
     line: true
     lifetime: 12
     interp: pow3Out
 }
+    despawnEffect: {
+    type: WaveEffect
+    sizeFrom: 0
+    sizeTo: 6
+    colorFrom: 96A5F8FF
+    colorTo: 96A5F8FF
+    strokeFrom: 3
+    strokeTo: 0
+    lifetime: 12
+    }
     shootEffect: {
     type: WaveEffect
     sizeFrom: 0
     sizeTo: 6
-    colorFrom: "96A5F8FF"
-    colorTo: "96A5F8FF"
+    colorFrom: 96A5F8FF
+    colorTo: 96A5F8FF
     strokeFrom: 3
     strokeTo: 0
     lifetime: 6
