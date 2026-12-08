@@ -5,10 +5,14 @@ speed: 0.075
 itemCapacity: 20
 health: 300
 category: distribution
-research: cmtc-blk-01-tube
+research: {
+  parent: cmtc-blk-01-tube
+  planet: dkv-candemor
+  objectives: [ COMING-SOON ]
+}
 requirements: [
-  cmtc-itm-10-darkite/2
   cmtc-itm-09-obsidian/1
+  cmtc-itm-10-darkite/2
 ]
 consumes: {
   power: 0.0166666666666

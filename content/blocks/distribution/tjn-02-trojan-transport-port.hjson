@@ -5,9 +5,10 @@ itemCapacity: 300
 size: 2
 category: distribution
 requirements: [
-  silicon/140
-  titanium/25
-  cmtc-itm-07-refined-tin/90
-  cmtc-itm-10-darkite/50
+  silicon/40
+  titanium/20
+  cmtc-itm-07-refined-tin/30
+  cmtc-itm-10-darkite/20
 ]
+research: tjn-01-trojan-transport-bay
 researchCostMultiplier: 1
