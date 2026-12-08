@@ -8,16 +8,16 @@ category: power
 
 buildTime: 60
 requirements: [
-  cmtc-itm-06-aluminum/45
-  cmtc-itm-02-ruined-tin/20
   cmtc-itm-01-quartz/50
+  cmtc-itm-02-ruined-tin/20
+  cmtc-itm-06-aluminum/45
 ]
 
 consumes: {
-  liquids: [  gas-02-sulfur-gas/0.25, lqd-01-liquid-sulfur/0.3 ]
+  liquids: [  gas-02-sulfur-gas/0.25, lqd-01-liquid-sulfur/0.2 ]
 }
 
-powerProduction: 2.5
+powerProduction: 3
 generateEffect: [ generatespark, pulverize ]
 ambientSound: loopBio
 ambientSoundVolume: 0.2

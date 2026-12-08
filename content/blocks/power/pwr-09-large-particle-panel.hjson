@@ -1,0 +1,25 @@
+type: HeaterGenerator
+name: Large Particle Panel
+description: Produces power from particles of the atmosphere... how is it producing heat?!
+health: 700
+size: 3
+itemCapacity: 0
+liquidCapacity: 0
+squareSprite: false
+powerProduction: 0.5
+generateEffect: none
+heatOutput: 2
+drawer: {}
+rotate: false
+requirements: [
+  silicon/18
+  cmtc-itm-04-iron-ingot/18
+  cmtc-itm-06-aluminum/24
+  cmtc-itm-09-obsidian/10
+]
+category: power
+research: {
+  parent: pwr-08-particle-panel
+  objectives: [ COMING-SOON ]
+}
+researchCostMultiplier: 0.5

@@ -1,0 +1,21 @@
+type: HeaterGenerator
+name: Particle Panel
+description: Produces power from particles of the atmosphere... how is it producing heat?!
+health: 450
+size: 2
+itemCapacity: 0
+liquidCapacity: 0
+squareSprite: false
+powerProduction: 0.25
+generateEffect: none
+heatOutput: 1
+drawer: {}
+rotate: false
+requirements: [
+  silicon/8
+  cmtc-itm-04-iron-ingot/8
+  cmtc-itm-06-aluminum/12
+]
+category: power
+research: pwr-10-combustion-chamber
+researchCostMultiplier: 0.25
