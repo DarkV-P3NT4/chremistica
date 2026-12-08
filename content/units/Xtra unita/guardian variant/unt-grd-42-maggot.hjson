@@ -1,0 +1,184 @@
+type: crawl
+name: "Maggot [Guardian]"
+description: "Bites down enemy targets that gets too close to it's jaws, Has a mount to support itself from vulnerability, Able to crawl over most terrain."
+
+health: 1800
+armor: 6
+hitSize: 12.8
+speed: 1
+range: 28
+maxRange: 160
+itemCapacity: 0
+drawBody: false
+drawCell: true
+segments: 3
+segmentMag: 1
+segmentScl: 2.75
+segmentMaxRot: 30
+rotateSpeed: 3
+omniMovement: false
+drag: 0.24
+outlineColor: 2F2724
+canDrown: false
+floorMultiplier: 0
+faceTarget: true
+targetAir: false
+alwaysShootWhenMoving: true
+knockbackMultiplier: 0
+softShadowScl: 2.5
+
+immunities: [ cmtc-sts-03-speedy-ii, cmtc-sts-03-speedy-iii, cmtc-sts-04-sluggish-iii, cmtc-sts-02-deprived-ii, cmtc-sts-02-deprived-iii, cmtc-sts-05-amplified-i, cmtc-sts-05-amplified-ii, cmtc-sts-05-amplified-iii, cmtc-sts-06-dilemma-i, cmtc-sts-06-dilemma-ii, cmtc-sts-06-dilemma-iii, cmtc-sts-11-lightweight, burning, melting, cmtc-sts-13-sulfur-coated ]
+
+abilities: [
+{
+    type: RegenAbility
+    percentAmount: 0.025
+    }
+]
+
+weapons: [
+{
+    //for refined III
+    name: maggot-mandible
+    x: 0
+    y: 7.25
+    reload: 300
+    recoil: 0
+    mirror: false
+    rotate: false
+    shootSound: none
+    inaccuracy: 0
+    layerOffset: -0.001
+    shootStatus: cmtc-sts-07-refined-iii
+    shootStatusDuration: 300
+    shootCone: 15
+
+bullet: {
+    type: BasicBulletType
+    instantDisappear: true
+    damage: 0
+    speed: 8
+    lifetime: 4
+    hitSize: 10
+    height: 0
+    width: 0
+    hitEffect: none
+    despawnEffect: none
+    shootEffect: none
+    smokeEffect: none
+}
+}
+{
+    name: maggot-mandible
+    x: 0
+    y: 7.25
+    reload: 300
+    recoil: 0
+    recoilTime: 120
+    mirror: false
+    rotate: false
+    useAttackRange: false
+    shootSound: biteMaggot
+    inaccuracy: 0
+    layerOffset: -0.001
+    shootStatus: unmoving
+    shootStatusDuration: 300
+    shootCone: 15
+
+parts: [
+{
+    type: RegionPart
+    suffix: "-teeth"
+    x: 3.5
+    y: 0
+    rotation: -45
+    under: true
+    mirror: true
+    progress: reload
+    moveX: -1
+    moveY: 3
+    moveRot: 45
+    }
+]
+
+bullet: {
+    type: BasicBulletType
+    sprite: cmtc-chomp
+    collidesAir: false
+    damage: 600
+    recoil: -1
+    speed: 8
+    lifetime: 4
+    hitSize: 10
+    height: 15
+    width: 15
+    pierce: true
+    reflectable: false
+    absorbable: false
+    hittable: false
+    hitEffect: [ hitBulletColor, blastExplosion ]
+    despawnEffect: none
+    lifesteal: 1
+    shrinkY: 0
+    trailLength: 3
+    frontColor: F25555FF
+    backColor: A14553FF
+    trailColor: A14553FF
+    hitColor: F25555FF
+    shootEffect: none
+    smokeEffect: none
+    hitSound: hitMaggot
+    despawnSound: none
+    status: cmtc-sts-08-ruined-i
+    statusDuration: 300
+}
+    }
+{
+    name: maggot-mount
+    x: 0
+    y: 0
+    mirror: false
+    rotate: true
+    rotateSpeed: 4
+    shootSound: shoot
+    soundPitchMin: 0.6
+    soundPitchMax: 0.8
+    shake: 0.5
+    inaccuracy: 2
+    reload: 8
+    recoil: 1.25
+    shootY: 4.5
+
+bullet: {
+    type: BasicBulletType
+    sprite: cmtc-hard-bullet
+    width: 8
+    height: 12
+    shrinkY: 0.2
+    damage: 22
+    speed: 3.2
+    lifetime: 46.25
+    frontColor: F25555FF
+    backColor: A14553FF
+    trailColor: A14553FF
+    hitColor: F25555FF
+    trailLength: 8
+    hitEffect: hitBulletColor
+    despawnEffect: hitBulletColor
+    shootEffect: shootSmallColor
+    smokeEffect: {
+    type: ParticleEffect
+    colorFrom: F25555FF
+    colorTo: F25555FF
+    sizeFrom: 2
+    sizeTo: 0
+    length: 8
+    particles: 6
+    interp: pow3Out
+    sizeInterp: pow3In
+    lifetime: 24
+    cone: 30
+}
+}
+}
+]
