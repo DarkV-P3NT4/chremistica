@@ -70,35 +70,53 @@ bullet: {
     keepVelocity: false
     damage: 0
     splashDamage: 65
-    splashDamageRadius: 13.6
+    splashDamageRadius: 20
     buildingDamageMultiplier: 0.01
     knockback: 0.8
     speed: 3.2
     lifetime: 65.625
     height: 10
     width: 10
-    hitEffect: {
+    hitEffect: [
+{
     type: WaveEffect
     sizeFrom: 0
-    sizeTo: 8
+    sizeTo: 22
     colorFrom: FFD37FFF
     colorTo: FFD37FFF
     strokeFrom: 2
     strokeTo: 0.25
-    lifetime: 13.6
+    lifetime: 12
 }
-    despawnEffect: {
+{
     type: ParticleEffect
-    sizeFrom: 2.4
+    sizeFrom: 6
     sizeTo: 0
-    lifetime: 16
+    lifetime: 24
     colorFrom: FFD37FFF
     colorTo: FFD37FFF
     interp: pow3Out
-    particles: 10
-    length: 15
-    sizeChangeStart: 10
+    particles: 4
+    length: 16
+    sizeInterp: pow3In
 }
+{
+    type: ParticleEffect
+    line: true
+    lenFrom: 4
+    lenTo: 3
+    strokeFrom: 2.5
+    strokeTo: 0
+    lifetime: 32
+    colorFrom: FFD37FFF
+    colorTo: FFD37FFF
+    interp: pow3Out
+    particles: 6
+    length: 26
+    sizeInterp: pow3In
+}
+    ]
+    despawnEffect: none
     shrinkY: 0
     frontColor: FFD37FFF
     backColor: D4816BFF

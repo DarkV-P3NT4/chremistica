@@ -3,7 +3,7 @@ name: "Mauna"
 description: "Defends the serverware core, Capable of mining and building. Able to traverse through rough terrrain easily."
 details: "The third and final core unit of Candemor."
 
-health: 1260
+health: 1100
 armor: 6
 hitSize: 19.5
 speed: 1.5
@@ -38,9 +38,9 @@ targetBuildingsMobile: false
 knockbackMultiplier: 0
 
 research: {
-    parent: cmtc-asp-core-circuit
+    parent: cmtc-unt-a1-2-core-fiji
     planet: dkv-candemor
-    requiresUnlock: false
+    objectives: [ cmtc-asr-core-serverware ]
 }
 
 abilities: [

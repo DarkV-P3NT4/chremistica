@@ -25,7 +25,6 @@ mineTier: 3
 mineBeamOffset: 12
 buildSpeed: 0.9
 buildBeamOffset: 12
-alwaysUnlocked: true
 rotateToBuilding: false
 drag: 0.24
 outlineColor: 2F2724
@@ -39,9 +38,9 @@ targetBuildingsMobile: false
 knockbackMultiplier: 0
 
 research: {
-    parent: cmtc-asp-core-circuit
+    parent: cmtc-unt-a1-1-core-mayon
     planet: dkv-candemor
-    requiresUnlock: false
+    objectives: [ cmtc-asq-core-array ]
 }
 
 abilities: [
