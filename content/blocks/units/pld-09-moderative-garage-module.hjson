@@ -1,0 +1,20 @@
+type: UnitAssemblerModule
+name: Moderative Garage Module
+description: Adds up the Modular intensity on the Garage Bay to modify and change the subject of the outputted unit, Can be used as input for Recipe.
+size: 3
+category: units
+research: cmtc-pld-08-minimal-garage-module
+requirements: [
+  silicon/750
+  cmtc-itm-04-iron-ingot/450
+  cmtc-itm-07-refined-tin/300
+  cmtc-itm-09-obsidian/450
+  cmtc-itm-10-darkite/300
+]
+buildTime: 600
+consumes: {
+  power: 5
+}
+tier: 2
+regionSuffix: "-refined"
+researchCostMultiplier: 0.5

@@ -1,0 +1,23 @@
+type: UnitCargoLoader
+name: "Builder Beacon [T2]"
+description: "A magical beacon that constructs a beacon orb, Builder orbs makes units with the ability to build go much faster."
+size: 3
+unitType: unt-xt-101-builder-beacon-orb-ii
+unitBuildTime: 4800
+consumes: {
+  power: 3
+  liquids: [ lqd-03-liquid-nitrogen/0.25, gas-02-sulfur-gas/0.1 ]
+}
+polyColor: 7BCD83FF
+polyRadius: 4.5
+itemCapacity: 0
+category: units
+databaseTag: beacons
+buildTime: 300
+squareSprite: false
+requirements: [
+  cmtc-itm-07-refined-tin/100
+  cmtc-itm-09-obsidian/140
+  cmtc-itm-10-darkite/90
+  cmtc-itm-14-violium-gem/30
+]

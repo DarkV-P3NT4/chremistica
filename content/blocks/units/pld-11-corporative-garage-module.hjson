@@ -1,0 +1,21 @@
+type: UnitAssemblerModule
+name: Corporative Garage Module
+description: Adds up the Modular intensity on the Garage Bay to modify and change the subject of the outputted unit, Can be used as input for Recipe.
+size: 5
+category: units
+research: cmtc-pld-10-secretary-garage-module
+requirements: [
+  silicon/1350
+  surge-alloy/500
+  cmtc-itm-09-obsidian/1250
+  cmtc-itm-10-darkite/800
+  cmtc-itm-14-violium-gem/500
+  cmtc-itm-24-incandescent-tin/1000
+]
+buildTime: 3600
+consumes: {
+  power: 15
+}
+tier: 4
+regionSuffix: "-refined"
+researchCostMultiplier: 1

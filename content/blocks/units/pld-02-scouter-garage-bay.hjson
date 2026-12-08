@@ -3,7 +3,7 @@ name: "Scouter Garage Bay"
 description: "Capable of creating scouter hovers that can assist on exploration and skirmish tactics."
 health: 2000
 size: 5
-areaSize: 17
+areaSize: 11
 category: units
 droneType: cmtc-unt-xt1-engineer
 dronesCreated: 4
@@ -17,10 +17,10 @@ buildTime: 600
 
 requirements: [
     silicon/300
-    cmtc-itm-09-obsidian/100
-    cmtc-itm-07-refined-tin/150
-    cmtc-itm-06-aluminum/350
     cmtc-itm-01-quartz/250
+    cmtc-itm-06-aluminum/350
+    cmtc-itm-07-refined-tin/150
+    cmtc-itm-09-obsidian/100
 ]
 
 plans: [
@@ -48,7 +48,7 @@ cmtc-gravitron-component/2
 {
 type: UnitAssemblerPlan
 unit: cmtc-unt-4-3-hooves
-time: 750
+time: 2400
 requirements: [
 cmtc-ai-chip-scouter/4
 cmtc-gravitron-component/4
@@ -57,7 +57,7 @@ cmtc-gravitron-component/4
 {
 type: UnitAssemblerPlan
 unit: cmtc-unt-4-4-claws
-time: 750
+time: 3900
 requirements: [
 cmtc-ai-chip-scouter/8
 cmtc-gravitron-component/6
@@ -66,7 +66,7 @@ cmtc-gravitron-component/6
 {
 type: UnitAssemblerPlan
 unit: cmtc-unt-4-5-katars
-time: 750
+time: 7200
 requirements: [
 cmtc-ai-chip-scouter/15
 cmtc-gravitron-component/10

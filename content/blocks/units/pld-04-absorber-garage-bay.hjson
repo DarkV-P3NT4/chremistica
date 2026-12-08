@@ -3,7 +3,7 @@ name: "Absorber Garage Bay"
 description: "Capable of creating durable worms that can absorb and regenerate damage taken from it."
 health: 2000
 size: 5
-areaSize: 17
+areaSize: 11
 category: units
 droneType: cmtc-unt-xt1-engineer
 dronesCreated: 4
@@ -17,10 +17,10 @@ buildTime: 600
 
 requirements: [
     silicon/300
-    cmtc-itm-09-obsidian/100
-    cmtc-itm-07-refined-tin/150
-    cmtc-itm-06-aluminum/350
     cmtc-itm-01-quartz/250
+    cmtc-itm-06-aluminum/350
+    cmtc-itm-07-refined-tin/150
+    cmtc-itm-09-obsidian/100
 ]
 
 plans: [
@@ -43,6 +43,33 @@ cmtc-wll-06-silicon-wall-large/1
 cmtc-ai-chip-absorber/2
 cmtc-sustain-component/2
 cmtc-mandible-component/1
+]
+}
+{
+type: UnitAssemblerPlan
+unit: cmtc-unt-6-3-slither
+time: 3000
+requirements: [
+cmtc-ai-chip-absorber/4
+cmtc-sustain-component/4
+]
+}
+{
+type: UnitAssemblerPlan
+unit: cmtc-unt-6-4-vertebrae
+time: 4800
+requirements: [
+cmtc-ai-chip-absorber/8
+cmtc-sustain-component/8
+]
+}
+{
+type: UnitAssemblerPlan
+unit: cmtc-unt-6-5-gluttony
+time: 7200
+requirements: [
+cmtc-ai-chip-absorber/15
+cmtc-sustain-component/15
 ]
 }
 ]

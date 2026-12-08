@@ -5,9 +5,9 @@ size: 3
 category: units
 research: cmtc-pld-19-refined-light-conveyor
 requirements: [
-    cmtc-itm-09-obsidian/40
-    silicon/40
     graphite/20
+    silicon/40
+    cmtc-itm-09-obsidian/40
 ]
 buildTime: 60
 canOverdrive: false

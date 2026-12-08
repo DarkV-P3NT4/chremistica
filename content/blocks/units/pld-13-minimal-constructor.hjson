@@ -9,9 +9,9 @@ buildTime: 150
 category: units
 
 requirements: [
+    silicon/75
     cmtc-itm-01-quartz/100
     cmtc-itm-02-ruined-tin/100
-    silicon/75
     cmtc-itm-09-obsidian/25
 ]
 

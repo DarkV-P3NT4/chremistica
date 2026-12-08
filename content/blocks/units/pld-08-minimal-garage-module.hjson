@@ -1,19 +1,18 @@
 type: UnitAssemblerModule
 name: Minimalist Garage Module
-description: Increases the tier of the garage bay by 1.
+description: Adds up the Modular intensity on the Garage Bay to modify and change the subject of the outputted unit, Can be used as input for Recipe.
 size: 3
 category: units
 research: cmtc-pld-01-generalist-garage-bay
 requirements: [
   silicon/300
-  cmtc-itm-09-obsidian/150
-  cmtc-itm-07-refined-tin/200
-  graphite/500
   cmtc-itm-04-iron-ingot/300
+  cmtc-itm-07-refined-tin/200
+  cmtc-itm-09-obsidian/150
 ]
 buildTime: 300
 consumes: {
-  power: 1
+  power: 2.5
 }
 tier: 1
 regionSuffix: "-refined"

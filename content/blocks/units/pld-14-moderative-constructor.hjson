@@ -9,11 +9,11 @@ buildTime: 150
 category: units
 
 requirements: [
+    graphite/80
+    silicon/75
     cmtc-itm-01-quartz/150
     cmtc-itm-07-refined-tin/100
-    silicon/75
     cmtc-itm-09-obsidian/50
-    graphite/80
 ]
 
 minBlockSize: 1
@@ -36,6 +36,7 @@ filter: [
     cmtc-wll-12-refined-titanium-wall-large,
     cmtc-wll-15-bromium-wall,
     cmtc-wll-16-bromium-wall-large,
+    cmtc-pwr-02-silicon-node,
     cmtc-ai-chip-generalist,
     cmtc-ai-chip-scouter,
     cmtc-ai-chip-specialist,
