@@ -10,6 +10,10 @@ leaks: false
 junctionReplacement: cmtc-znd-03-zenduit-overhead
 bridgeReplacement: cmtc-znd-04-zenduit-elevator
 underBullets: true
-research: znd-01-zenduit
+research: {
+  parent: cmtc-znd-01-zenduit
+  planet: dkv-candemor
+  objectives: [ COMING-SOON ]
+}
 researchCostMultiplier: 0.5
 liquidCapacity: 50
