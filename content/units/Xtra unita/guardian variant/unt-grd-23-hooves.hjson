@@ -1,0 +1,316 @@
+type: hover
+name: "Hooves [Guardian]"
+description: "Fires streams of lasers at enemy targets and covers a large area from it, Equipped with point defense mounts, Able to hover over bodies of liquid and hazards."
+
+health: 2100
+armor: 8
+hitSize: 25
+speed: 1.4
+rotateSpeed: 2.5
+faceTarget: true
+drag: 0.08
+accel: 0.095
+deathShake: 15
+rippleScale: 0
+range: 100
+maxRange: 170
+strafePenalty: 1
+targetAir: false
+targetGround: true
+canDrown: false
+hovering: true
+outlineColor: 2F2724
+shadowElevation: 0.2
+mechFrontSway: 0
+mechSideSway: 0
+mechStride: 0
+itemCapacity: 0
+stepSound: none
+moveSound: loopHover
+moveSoundVolume: 0.9
+moveSoundPitchMin: 0.5
+moveSoundPitchMax: 1.1
+knockbackMultiplier: 2.15
+
+immunities: [ cmtc-sts-02-deprived-i, cmtc-sts-02-deprived-ii, cmtc-sts-02-deprived-iii, cmtc-sts-04-sluggish-ii, cmtc-sts-05-amplified-i, cmtc-sts-05-amplified-ii, cmtc-sts-06-dilemma-i, cmtc-sts-06-dilemma-ii, cmtc-sts-06-dilemma-iii, cmtc-sts-08-ruined-i, shocked ]
+
+engines: [
+{
+    x: 4
+    y: -12
+    radius: 3.5
+    rotation: -90
+}
+{
+    x: -4
+    y: -12
+    radius: 3.5
+    rotation: -90
+}
+]
+useEngineElevation: false
+lowAltitude: true
+
+abilities: [
+{
+    type: StatusFieldAbility
+    effect: cmtc-sts-03-speedy-ii
+    duration: 30
+    reload: 180
+    range: 0
+    }
+  {
+    type: MoveEffectAbility
+    teamColor: true
+    effect: missileTrailShort
+    x: -4
+    y: -12
+    interval: 4
+    minVelocity: 0.1
+  }
+  {
+    type: MoveEffectAbility
+    teamColor: true
+    effect: missileTrailShort
+    x: 4
+    y: -12
+    interval: 4
+    minVelocity: 0.1
+  }
+{
+    type: ShieldArcAbility
+    radius: 40
+    angle: 135
+    width: 8
+    cooldown: 600
+    whenShooting: false
+    missileUnitMultiplier: 0.8
+    chanceDeflect: 0.5
+    reflectVel: 2
+    reflectTime: 5
+    max: 480
+    regen: 0.5
+    pushUnits: false
+}
+]
+
+parts: [
+{
+    type: HoverPart
+    color: 96A5F8FF
+    radius: 10
+    sides: 4
+    layerOffset: -0.0001
+    x: 6
+    y: 5
+    phase: 60
+    }
+{
+    type: HoverPart
+    color: 96A5F8FF
+    radius: 10
+    sides: 4
+    layerOffset: -0.0001
+    x: -6
+    y: 5
+    phase: 60
+    }
+{
+    type: RegionPart
+    suffix: "-glow"
+    progress: charge
+    color: 6369AEFF
+    colorTo: 96A5F8FF
+    blending: additive
+    outline: false
+    layer: -1
+}
+]
+
+weapons: [
+{
+    name: hooves-laser
+    x: 0
+    y: 0
+    mirror: false
+    top: false
+    rotate: false
+    reload: 160
+    recoil: 0
+    cooldownTime: 75
+    shootSound: shootHooves
+    shootSoundVolume: 0.75
+    chargeSound: chargeHooves
+    shootY: 1.5
+    shake: 3
+    shootCone: 3.5
+    shootStatus: unmoving
+    shootStatusDuration: 115
+    parentizeEffects: true
+
+shoot: {
+    type: ShootMulti
+    firstShotDelay: 46
+
+source: {
+    type: ShootPattern
+    firstShotDelay: 46
+    shots: 1
+}
+  dest: [
+{
+    type: ShootBarrel
+    shots: 3
+    barrels: [
+    0, 0, 67.5,
+    0, 0, -67.5,
+    0, 0, 0,
+]
+}
+{
+    type: ShootBarrel
+    firstShotDelay: 24
+    shots: 3
+    barrels: [
+    0, 0, 45,
+    0, 0, -45,
+    0, 0, 0,
+]
+}
+{
+    type: ShootBarrel
+    firstShotDelay: 48
+    shots: 3
+    barrels: [
+    0, 0, 22.5,
+    0, 0, -22.5,
+    0, 0, 0
+]
+}
+    ]
+}
+
+bullet: {
+    type: LaserBulletType
+    rangeOverride: 160
+    laserEffect: lancerLaserShootSmoke
+    hitEffect: hitLancer
+    length: 170
+    width: 30
+    sideAngle: 75
+    sideWidth: 2
+    sideLength: 20
+    damage: 60
+    pierce: true
+    laserAbsorb: true
+    maxDamageFraction: 0.1
+    armorMultiplier: -0.5
+    knockback: 5
+    impact: true
+    recoil: 0.1
+    lightningSpacing: 34
+    lightningLength: 4
+    lightningLengthRand: 4
+    lightningDamage: 10
+    lightningColor: 96A5F8FF
+    lightningDelay: 1
+    status: cmtc-sts-08-ruined-i
+    statusDuration: 90
+    collidesAir: false
+    colors: [ 6369AEFF, 96A5F8FF, ffffffff ]
+    shootEffect: [ colorSpark,
+{
+    type: ParticleEffect
+    particles: 4
+    line: true
+    sizeFrom: 4
+    sizeTo: 3.6
+    strokeFrom: 3
+    strokeTo: 0
+    lenFrom: 5
+    lenTo: 4
+    interp: pow3Out
+    sizeInterp: pow3In
+    colorFrom: FFFFFF
+    colorTo: 96A5F8FF
+    cone: 30
+    length: 56
+    lifetime: 32
+}
+{
+    type: ParticleEffect
+    sizeFrom: 6
+    sizeTo: 0
+    colorFrom: FFFFFF
+    colorTo: 96A5F8FF
+    colorInterp: pow3Out
+    interp: pow2In
+    length: 0
+    particles: 1
+    lifetime: 46
+}
+]
+    smokeEffect: sparkShoot
+    chargeEffect: [
+{
+    type: ParticleEffect
+    particles: 8
+    line: true
+    strokeFrom: 1.2
+    strokeTo: 2
+    lenFrom: 5
+    lenTo: 2
+    sizeInterp: smooth
+    interp: pow3In
+    colorFrom: 96A5F8FF
+    colorTo: FFFFFFFF
+    baseLength: -35
+    length: 38
+    lifetime: 46
+}
+{
+    type: WaveEffect
+    sizeFrom: 20
+    sizeTo: 0
+    colorFrom: 96A5F8FF
+    colorTo: FFFFFFFF
+    strokeFrom: 0.5
+    strokeTo: 4
+    lifetime: 46
+    interp: pow3In
+}
+{
+    type: ParticleEffect
+    sizeFrom: 0
+    sizeTo: 5
+    colorFrom: 6369AEFF
+    colorTo: 96A5F8FF
+    interp: pow2Out
+    length: 0
+    particles: 1
+    lifetime: 46
+}
+]
+}
+    }
+{
+    name: hooves-pointdefense
+    type: PointDefenseWeapon
+    color: 96A5F8FF
+    targetSwitchInterval: 2
+    targetInterval: 1
+    layerOffset: 0.1
+    mirror: true
+    x: 6.75
+    y: -0.5
+    reload: 7.5
+    shootSound: shootSegment
+
+bullet: {
+    maxRange: 120
+    damage: 30
+    shootEffect: sparkShoot
+    hitEffect: pointHit
+}
+    }
+]
