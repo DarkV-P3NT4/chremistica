@@ -56,7 +56,7 @@ parts: [
 weapons: [
 {
     name: sphere-cannon
-    layerOffset: 0.1
+    layerOffset: 0.001
     x: 0
     y: 0
     mirror: false

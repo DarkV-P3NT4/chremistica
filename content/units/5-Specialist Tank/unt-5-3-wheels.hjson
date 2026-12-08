@@ -86,7 +86,7 @@ weapons: [
     mirror: false
     reload: 240
     shootCone: 2.5
-    layerOffset: 0.1
+    layerOffset: 0.001
     recoil: 1
     cooldownTime: 120
     heatColor: 8B74A9FF
@@ -96,7 +96,6 @@ weapons: [
     shake: 3
     rotate: true
     rotateSpeed: 2
-    rotationLimit: 270
     recoilTime: 60
 
 shoot: {

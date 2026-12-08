@@ -22,7 +22,6 @@ floorMultiplier: 0.9
 
 immunities: [ cmtc-sts-02-deprived-i, cmtc-sts-06-dilemma-i ]
 
-
 treadRects: [
 {
     x: -20
@@ -37,6 +36,7 @@ weapons: [
     x: 0
     y: 0
     name: "tire-cannon"
+    layerOffset: 0.001
     reload: 75
     rotate: true
     mirror: false
@@ -77,14 +77,16 @@ bullet: {
     type: ParticleEffect
     particles: 12
     line: true
-    length: 12
+    length: 16
     colorFrom: 8B74A9FF
     colorTo: 8B74A9FF
-    sizeFrom: 2
-    sizeTo: 1.5
-    strokeFrom: 1.7
-    strokeTo: 1
-    lifetime: 20
+    lenFrom: 5
+    lenTo: 5
+    strokeFrom: 1.5
+    strokeTo: 0
+    lifetime: 30
+    interp: pow3Out
+    sizeInterp: pow3In
 }
 ]
     despawnEffect: none

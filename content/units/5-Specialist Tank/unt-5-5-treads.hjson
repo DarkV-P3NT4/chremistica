@@ -53,7 +53,7 @@ parts: [
 weapons: [
 {
     name: treads-launcher
-    layerOffset: 0.1
+    layerOffset: 0.001
     x: 0
     y: 0
     shootSound: shootScathe
