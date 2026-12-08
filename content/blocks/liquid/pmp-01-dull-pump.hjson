@@ -8,9 +8,9 @@ liquidCapacity: 24
 squareSprite: false
 research: cmtc-asp-core-circuit
 requirements: [
-  cmtc-itm-06-aluminum/20
-  cmtc-itm-02-ruined-tin/15
   cmtc-itm-01-quartz/20
+  cmtc-itm-02-ruined-tin/15
+  cmtc-itm-06-aluminum/20
 ]
 buildTime: 15
 pumpAmount: 0.1
