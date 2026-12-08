@@ -1,14 +1,15 @@
 type: legs
 
 name: "Blooms"
-description: "Fires EMP blasts and homing plasma missiles at enemy targets, can walk over most terrain."
+description: "Fires EMP blasts and homing plasma missiles at enemy targets, Hyperclocks allied units nearby, can walk over most terrain."
 
 health: 21000
 armor: 19
 speed: 0.5
 hitSize: 48
-rotateSpeed: 1.3
+rotateSpeed: 1
 deathShake: 50
+deathSound: deathBlooms
 buildSpeed: 1.5
 outlineColor: 2F2724
 itemCapacity: 0
@@ -30,7 +31,7 @@ legMoveSpace: 0.65
 legExtension: -2.5
 legStraightness: 0.2
 baseLegStraightness: 0.3
-rippleScale: 1.1
+rippleScale: 1.5
 
 allowLegStep: true
 hovering: true
@@ -44,7 +45,7 @@ stepSoundVolume: 1
 shadowElevation: 1.1
 groundLayer: 70
 
-immunities: [ cmtc-sts-23-hyperclock ]
+immunities: [ cmtc-sts-01-empowered-i, cmtc-sts-01-empowered-ii, cmtc-sts-02-deprived-i, cmtc-sts-03-speedy-ii, cmtc-sts-03-speedy-iii, cmtc-sts-04-sluggish-ii, cmtc-sts-04-sluggish-iii, cmtc-sts-05-amplified-iii, cmtc-sts-06-dilemma-iii, cmtc-sts-08-ruined-i, cmtc-sts-10-interrupted-iii, cmtc-sts-12-heavyweight, cmtc-sts-13-sulfur-coated, cmtc-sts-14-bromine-burns, cmtc-sts-23-hyperclock ]
 
 parts: [
 {
@@ -124,7 +125,34 @@ activeEffect: {
     maxVolume: 0.5
     minPitch: 1
     maxPitch: 1
-    effect: overdriveWave
+    effect: [
+{
+    type: WaveEffect
+    sizeFrom: 0
+    sizeTo: 80
+    colorFrom: FFD37F
+    colorTo: FFD37F
+    lifetime: 12
+    strokeFrom: 12
+    strokeTo: 0
+    interp: pow2Out
+}
+{
+    type: ParticleEffect
+    particles: 30
+    line: true
+    lenFrom: 8
+    lenTo: 12
+    colorFrom: FFD37F
+    colorTo: FFD37F
+    lifetime: 48
+    baseLength: 0
+    length: 100
+    interp: pow2Out
+    strokeFrom: 6
+    strokeTo: 0
+}
+    ]
 }
 }
 {
@@ -142,7 +170,7 @@ activeEffect: {
     damage: 20
     healPercent: 1.1
     sameTypeHealMult: 0.2
-    status: cmtc-sts-10-interrupted-i
+    status: cmtc-sts-10-interrupted-iii
     statusDuration: 240
     range: 80
     rotateSpeed: 1.5
@@ -175,7 +203,7 @@ bullet: {
     unitDamageScl: 0.25
     collidesTeam: true
     shrinkY: 0
-    healPercent: 15
+    healPercent: 10
     radius: 80
     timeIncrease: 2.5
     timeDuration: 1200
@@ -297,7 +325,7 @@ parts: [
     recoilTime: 30
     shake: 0.5
     inaccuracy: 3
-    shootSound: shootMissilePlasmaShort
+    shootSound: shootBloomsSecondary
     ejectEffect: none
     rotate: true
     mirror: true
@@ -357,7 +385,7 @@ bullet: {
     reflectable: false
     trailColor: 528866FF
     backColor: 528866FF
-    trailLength: 6
+    trailLength: 12
 }
     }
 {
@@ -429,7 +457,7 @@ bullet: {
     reflectable: false
     trailColor: 528866FF
     backColor: 528866FF
-    trailLength: 6
+    trailLength: 12
 }
     }
 ]

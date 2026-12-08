@@ -78,7 +78,6 @@ parts: [
       hollow: true
       radius: 10
       stroke: 0.2
-      haloRotateSpeed: 0.75
     }
 ]
 

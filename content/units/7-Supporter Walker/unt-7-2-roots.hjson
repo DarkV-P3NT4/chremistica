@@ -29,7 +29,6 @@ mineTier: 2
 
 legCount: 4
 legLength: 16
-legPairOffset: 2
 lockLegBase: true
 legContinuousMove: true
 legExtension: -3

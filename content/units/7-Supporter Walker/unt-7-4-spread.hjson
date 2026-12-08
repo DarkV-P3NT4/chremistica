@@ -115,6 +115,7 @@ weapons: [
     mirror: true
     reload: 30
     shootSound: shootEnergyShell
+    shootSoundVolume: 0.8
     recoil: 1.5
     recoilTime: 15
     cooldownTime: 15
@@ -143,7 +144,7 @@ bullet: {
     speed: 4
     lifetime: 60
     collidesTeam: true
-    healPercent: 3
+    healPercent: 1.5
     weaveMag: 4
     weaveScale: 4
     homingPower: 0.1
@@ -229,9 +230,9 @@ fragBullet: {
     knockback: 0.75
     impact: true
     speed: 4
-    lifetime: 30
+    lifetime: 40
     collidesTeam: true
-    healPercent: 1
+    healPercent: 0.5
     weaveMag: 2
     weaveScale: 2
     homingPower: 0.3
