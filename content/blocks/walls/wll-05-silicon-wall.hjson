@@ -1,20 +1,23 @@
 type: wall
 
 name: "Silicon Wall"
-description: "Protects structures from enemy projectiles. Can block electric arcs but interrupt automatic power connection."
+description: "Protects structures from enemy projectiles. Can block electric arcs but interrupt automatic power connection, Although can conduct power."
 
 health: 500
 
 size: 1
-buildTime: 6
+buildTime: 3
 requirements: [
   silicon/6
 ]
 
-researchCostMultiplier: 0.5
+researchCostMultiplier: 0.25
 research: {
     parent: cmtc-wll-03-iron-wall
     planet: dkv-candemor
 }
 insulated: true
+hasPower: true
+connectedPower: false
+conductivePower: true
 category: defense

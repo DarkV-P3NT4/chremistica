@@ -1,9 +1,9 @@
 type: wall
 
 name: "Large Obsidian Wall"
-description: "Protects structures from enemy projectiles. Explodes to shards dealing damage."
+description: "Protects structures from enemy projectiles. Explodes into shards dealing damage when destroyed."
 
-health: 3400
+health: 3000
 
 size: 2
 buildTime: 20
@@ -19,28 +19,29 @@ research: {
 
 destroySound: shootFuse
 destroySoundVolume: 0.2
+destroyBulletSameTeam: true
 destroyBullet: {
   type: BasicBulletType
-    damage: 6
-    speed: 0.1
-    lifetime: 0.5
+    damage: 0
+    instantDisappear: true
     hitEffect: explosion
     smokeEffect: smoke
-    fragBullets: 18
+    fragBullets: 16
     fragVelocityMin: 0.8
     fragVelocityMax: 1.5
     fragBullet: {
       type: BasicBulletType
-      damage: 80
+      damage: 16
       height: 18
       width: 12
+      shrinkY: 1
       lifetime: 8
       speed: 8
       pierce: true
       pierceCap: 4
       frontColor: 9773B3
       backColor: 7C658F
-      hitEffect: none
+      hitEffect: hitBulletColor
       despawnEffect: none
     }
   }

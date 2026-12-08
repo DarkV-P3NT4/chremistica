@@ -3,13 +3,13 @@ type: wall
 name: "Large Darkite Wall"
 description: "Protects structures from enemy projectiles. Corrupted magic starts to reflect back."
 
-health: 4000
+health: 3400
 
 size: 2
 buildTime: 18
 requirements: [
+  cmtc-itm-09-obsidian/8
   cmtc-itm-10-darkite/24
-  cmtc-itm-09-obsidian/4
 ]
 
 chanceDeflect: 15

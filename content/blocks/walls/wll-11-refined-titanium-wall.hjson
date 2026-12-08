@@ -3,7 +3,8 @@ type: wall
 name: "Refined Titanium Wall"
 description: "Protects structures from enemy projectiles. an even harder Wall."
 
-health: 750
+health: 700
+armor: 2
 
 size: 1
 buildTime: 4
@@ -14,8 +15,9 @@ requirements: [
 
 researchCostMultiplier: 0.5
 research: {
-    parent: cmtc-wll-09-obsidian-wall
+    parent: cmtc-wll-07-refined-tin-wall
     planet: dkv-candemor
+    objectives: [ COMING-SOON ]
 }
 
 category: defense

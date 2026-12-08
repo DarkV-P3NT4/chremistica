@@ -1,0 +1,48 @@
+type: wall
+
+name: "Huge Obsidian Wall"
+description: "Protects structures from enemy projectiles. Explodes to shards dealing damage."
+
+health: 6750
+
+size: 3
+buildTime: 45
+requirements: [
+  cmtc-itm-09-obsidian/72
+]
+
+researchCostMultiplier: 0.5
+research: {
+    parent: cmtc-wll-10-obsidian-wall-large
+    planet: dkv-candemor
+}
+
+destroySound: shootFuse
+destroySoundVolume: 0.2
+destroyBullet: {
+  type: BasicBulletType
+    damage: 0
+    instantDisappear: true
+    hitEffect: explosion
+    smokeEffect: smoke
+    fragBullets: 36
+    fragVelocityMin: 0.8
+    fragVelocityMax: 1.5
+    fragBullet: {
+      type: BasicBulletType
+      damage: 16
+      height: 18
+      width: 12
+      shrinkY: 1
+      lifetime: 8
+      speed: 8
+      pierce: true
+      pierceCap: 4
+      frontColor: 9773B3
+      backColor: 7C658F
+      hitEffect: hitBulletColor
+      despawnEffect: none
+    }
+  }
+
+category: defense

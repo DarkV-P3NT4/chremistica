@@ -6,7 +6,7 @@ description: "Protects structures from enemy projectiles. a Durable Wall."
 health: 4860
 
 size: 3
-buildTime: 63
+buildTime: 36
 requirements: [
   cmtc-itm-04-iron-ingot/54
 ]

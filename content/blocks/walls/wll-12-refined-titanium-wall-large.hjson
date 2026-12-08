@@ -3,7 +3,8 @@ type: wall
 name: "Large Refined Titanium Wall"
 description: "Protects structures from enemy projectiles. an even harder Wall."
 
-health: 3000
+health: 2800
+armor: 8
 
 size: 2
 buildTime: 16

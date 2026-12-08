@@ -1,0 +1,88 @@
+type: PowerTurret
+name: Incandescent Tin Wall
+description: "Protects structures from enemy projectiles, Can heat up enemy targets the closer they are, Explodes into flames when destroyed."
+
+size: 1
+health: 1000
+armor: 3
+category: defense
+research: cmtc-wll-07-refined-tin-wall
+drawer: {
+  type: DrawTurret
+  basePrefix: blank-
+}
+requirements: [
+  cmtc-itm-07-refined-tin/6
+  cmtc-itm-24-incandescent-tin/12
+]
+buildTime: 36.975
+researchCostMultiplier: 1
+reload: 60
+rotateSpeed: 0
+smokeEffect: none
+shootX: 0
+shootY: 0
+shootCone: 360
+shootSound: none
+elevation: 0
+range: 80
+recoil: 0
+shootType: {
+  instantDisappear: true
+  damage: 0
+  splashDamage: 15
+  splashDamageRadius: 80
+  despawnEffect: none
+  hitEffect: burning
+  shootEffect: {
+    type: WaveEffect
+    sizeFrom: 0
+    sizeTo: 80
+    strokeFrom: 4
+    strokeTo: 0
+    colorFrom: E3BD91
+    colorTo: E3BD91
+    interp: pow3Out
+    lifetime: 12
+  }
+  fragBullets: 1
+fragBullet: {
+  instantDisappear: true
+  damage: 0
+  splashDamage: 15
+  splashDamageRadius: 40
+  despawnEffect: {
+    type: WaveEffect
+    sizeFrom: 0
+    sizeTo: 40
+    strokeFrom: 4
+    strokeTo: 0
+    colorFrom: E3BD91
+    colorTo: E3BD91
+    interp: pow3Out
+    lifetime: 12
+  }
+  hitEffect: burning
+  status: burning
+  statusDuration: 180
+}
+}
+
+destroyBullet: {
+    instantDisappear: true
+    damage: 0
+    splashDamage: 50
+    splashDamageRadius: 40
+    despawnSound: blockExplodeFlammable
+    despawnEffect: [ flakExplosionBig, hitLancer, hitFlameSmall ]
+    hitEffect: none
+    hitColor: E3BD91
+    makeFire: true
+    incendChance: 1
+    incendAmount: 4
+    incendSpread: 8
+}
+
+consumes: {}
+rotate: false
+lockRotation: true

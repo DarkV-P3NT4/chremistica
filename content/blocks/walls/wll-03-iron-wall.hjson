@@ -4,9 +4,10 @@ name: "Iron Wall"
 description: "Protects structures from enemy projectiles. a Durable Wall."
 
 health: 540
+armor: 1
 
 size: 1
-buildTime: 7
+buildTime: 4
 requirements: [
   cmtc-itm-04-iron-ingot/6
 ]

@@ -11,7 +11,7 @@ requirements: [
   cmtc-itm-07-refined-tin/6
 ]
 
-researchCostMultiplier: 0.5
+researchCostMultiplier: 0.25
 research: {
     parent: cmtc-wll-05-silicon-wall
     planet: dkv-candemor

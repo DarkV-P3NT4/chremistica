@@ -1,20 +1,23 @@
 type: wall
 
 name: "Large Silicon Wall"
-description: "Protects structures from enemy projectiles. Can block electric arcs but interrupt automatic power connection."
+description: "Protects structures from enemy projectiles. Can block electric arcs but interrupt automatic power connection, Although can conduct power."
 
 health: 2000
 
 size: 2
-buildTime: 24
+buildTime: 12
 requirements: [
   silicon/24
 ]
 
-researchCostMultiplier: 0.5
+researchCostMultiplier: 0.25
 research: {
     parent: wll-05-silicon-wall
     planet: dkv-candemor
 }
 insulated: true
+hasPower: true
+connectedPower: false
+conductivePower: true
 category: defense

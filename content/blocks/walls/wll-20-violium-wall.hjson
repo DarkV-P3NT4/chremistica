@@ -1,0 +1,47 @@
+type: wall
+
+name: "Violium Wall"
+description: "Protects structures from enemy projectiles. Charged properties of this gem causes it to electrocute enemies when taking damage, Releases electrical charges upon destruction, Can conduct power."
+details: "Is this Stacked?"
+hideDetails: false
+
+health: 1000
+
+size: 1
+buildTime: 6
+requirements: [
+  cmtc-itm-01-quartz/12
+  cmtc-itm-14-violium-gem/6
+]
+
+lightningChance: 0.1
+lightningDamage: 30
+lightningLength: 20
+lightningColor: B170C7
+
+destroyBulletSameTeam: true
+destroyBullet: {
+    instantDisappear: true
+    damage: 0
+    despawnSound: explosionArtilleryShock
+    despawnEffect: [ flakExplosionBig, hitLancer, colorSpark ]
+    hitEffect: none
+    hitColor: B170C7
+    lightningColor: B170C7
+    lightningLength: 15
+    lightningDamage: 30
+    lightningLengthRand: 2
+    lightning: 2
+}
+
+hasPower: true
+connectedPower: false
+conductivePower: true
+
+researchCostMultiplier: 1
+research: {
+    parent: cmtc-wll-13-darkite-wall
+    planet: dkv-candemor
+}
+
+category: defense

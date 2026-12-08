@@ -1,10 +1,9 @@
 type: wall
 
 name: "Obsidian Wall"
-description: "Protects structures from enemy projectiles. Explodes to shards dealing damage."
+description: "Protects structures from enemy projectiles. Explodes into shards dealing damage when destroyed."
 
-health: 850
-
+health: 750
 size: 1
 buildTime: 5
 requirements: [
@@ -15,32 +14,34 @@ researchCostMultiplier: 0.5
 research: {
     parent: cmtc-wll-07-refined-tin-wall
     planet: dkv-candemor
+    objectives: [ COMING-SOON ]
 }
 
 destroySound: shootFuse
 destroySoundVolume: 0.2
+destroyBulletSameTeam: true
 destroyBullet: {
   type: BasicBulletType
-    damage: 6
-    speed: 0.1
-    lifetime: 0.5
+    damage: 0
+    instantDisappear: true
     hitEffect: explosion
     smokeEffect: smoke
-    fragBullets: 12
+    fragBullets: 4
     fragVelocityMin: 0.8
     fragVelocityMax: 1.5
     fragBullet: {
       type: BasicBulletType
-      damage: 40
+      damage: 16
       height: 18
       width: 12
+      shrinkY: 1
       lifetime: 8
       speed: 8
       pierce: true
       pierceCap: 4
       frontColor: 9773B3
       backColor: 7C658F
-      hitEffect: none
+      hitEffect: hitBulletColor
       despawnEffect: none
     }
   }

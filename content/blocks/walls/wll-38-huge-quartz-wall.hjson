@@ -6,7 +6,7 @@ description: "Protects structures from enemy projectiles. a Cheap Deploying Wall
 health: 3600
 
 size: 3
-buildTime: 36
+buildTime: 18
 requirements: [
   cmtc-itm-01-quartz/54
 ]

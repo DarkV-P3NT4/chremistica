@@ -4,9 +4,10 @@ name: "Large Iron Wall"
 description: "Protects structures from enemy projectiles. a Durable Wall."
 
 health: 2160
+armor: 4
 
 size: 2
-buildTime: 28
+buildTime: 16
 requirements: [
   cmtc-itm-04-iron-ingot/24
 ]
