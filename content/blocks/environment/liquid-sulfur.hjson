@@ -6,6 +6,6 @@ liquidDrop: cmtc-lqd-01-liquid-sulfur
 isLiquid: true
 cacheLayer: water
 liquidMultiplier: 1
-albedo: 0.75
-drownTime: 600
+albedo: 0.2
+drownTime: 0
 supportsOverlay: true
